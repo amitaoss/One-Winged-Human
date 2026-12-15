@@ -1,0 +1,153 @@
+# =====================================================================
+#  CHAPTER 3  -  One Winged Human
+#  Diterjemahkan dari "Naskah Gameplay Detail (Chapter 3)".
+#  Perintah / tag baru di chapter ini:
+#    PUZZLE: nama_level          mainkan puzzle (prefab di Resources/PuzzleLevels)
+#    LILI{blur;crack=N}: teks    retakan layar sampai ke-N (1..5). Retakan mengenai karakter, bukan kotak dialog.
+#                                Retakan & blur hilang otomatis saat BG berganti.
+# =====================================================================
+
+BGM: bgm_chapter3
+
+# ---------------------------------------------------------------- Bangun tidur
+BG: Kamar Lili jendela pagi
+SHOW: LILI default
+LILI: Sisir itu masih di bawah bantal. Aku nggak sanggup menyentuhnya setelah kejadian kemarin, jadi aku hanya berbaring sambil menatap langit-langit..
+LILI: Pikiranku masih kacau. Bagaimana mungkin semua itu terjadi hanya dalam sehari?
+LILI: Aku menghela napas, lalu duduk tegak dan menyelipkan rambut ke belakang telinga. Namun, rambutku justru jatuh di samping pipi.
+SHOW: LILI confused
+LILI: Tunggu… rambutku? Jari-jariku tak menemukan telinga runcing seperti biasanya…
+SHOW: LILI confused open mouth
+LILI: “…Apa?”
+SHOW: LILI confused
+LILI: Aku langsung duduk tegak dan meraba kedua sisi kepalaku
+LILI: Nggak ada ujung atau lekukan yang biasa kurasakan sejak kecil. Hanya telinga manusia yang bulat dan biasa.
+SHOW: LILI confused open mouth
+LILI: “Nggak, nggak. Itu — nggak mungkin….kok bisaa….nggak mungkin —”
+
+BG: Cermin Retak Kamar Lili
+LILI: Aku hampir tersandung selimut saat bergegas menuju cermin retak di sudut kamar.
+LILI: Bayanganku tampak asing, terpecah oleh retakan kaca. Aku buru-buru menyibakkan rambut dan membelalakkan mata.
+
+BG: CG Telinga Lili
+LILI: Nggak ada telinga runcing.
+LILI: Bagaimana bisa?
+
+BG: CG Punggung Lili
+LILI: Dengan panik, aku berbalik untuk melihat punggungku. nggak ada apa-apa.
+LILI: Nggak ada sayap. Bahkan sayap cacat yang selama ini menyeret di belakangku, berat dan nggak guna, tetapi tetap milikku.
+LILI: Yang ada hanya punggung polos di balik kain poncoku, seolah tak pernah ada apa pun di sana.
+
+BG: Kamar Lili
+SHOW: LILI confused open mouth
+LILI: “Ini bukan— kapan ini— ada apa denganku—”
+LILI: “Tolong kembalikan. Apapun yang terjadi, kembalilah—”
+
+# ---------------------------------------------------------------- Ruang tengah
+BG: Ruang Tengah
+LILI: Sepanjang pagi, aku membalut kepalaku dengan syal yang terlalu ketat dan memakai tudung meski cuaca panas.
+LILI: Saat Mama bertanya, aku hanya bilang sedang sakit kepala. Itu bukan sepenuhnya bohong, karena kepalaku memang berdenyut sejak bangun tidur.
+SHOW: WILL worried
+WILL: “Kak, kenapa kamu pakai itu? Padahal lagi nggak dingin.”
+SHOW: LILI winced open mouth
+LILI: “Jangan sekarang, Will.”
+SHOW: WILL default
+LILI: Dia tersentak sedikit, wajahnya tiba-tiba muram, lalu mundur keluar ruangan tanpa berkata apa-apa.
+SHOW: LILI default
+LILI: Aku nggak bermaksud begitu, aku nggak pernah bermaksud begitu.
+SHOW: LILI winced
+LILI: Namun, akhir-akhir ini, kata-kata tajam selalu terlontar sebelum sempat kutahan.
+LILI: Seolah ada sesuatu dalam diriku yang sudah terlalu lama tertekan, hingga hal sekecil apa pun bisa menjadi pemicu yang membuatku meledak.
+SHOW: LILI annoyed
+LILI: “Kenapa ini terjadi…kenapa ini terjadi padaku…”
+
+# ---------------------------------------------------------------- Gudang
+BG: Gudang
+SHOW: LILI default
+LILI: Aku nggak ingat memutuskan untuk turun ke sini. Kakiku seolah membawaku sendiri, seperti yang sering terjadi akhir-akhir ini.
+LILI: Ruang penyimpanan di bawah rumah dipenuhi perabot tua, mainan rusak, dan kotak-kotak berdebu yang sudah lama nggak disentuh.
+SHOW: LILI winced
+LILI: Entah kenapa, berada di sini membuat dadaku semakin sesak. Aku nggak tahu alasannya, dan nggak ingin tahu.
+LILI: Namun, sebelum sempat menahan diri, tanganku sudah meraih kotak terdekat.
+
+# ---------------------------------------------------------------- Hidden-Object: Gudang
+HIDDEN: Chapter3_Gudang
+
+# ---------------------------------------------------------------- Menemukan barang-barang
+BG: Gudang
+SHOW: LILI default
+POPUP: Mainan Sayap Kayu
+LILI: Sayap mainan kayu itu terasa begitu akrab di tanganku, seolah aku sudah hafal beratnya.
+LILI: Aku nggak ingat pernah memainkannya. Lalu, kok rasanya begitu akrab?
+POPUP: hide
+POPUP: Baju Terlipat
+SHOW: LILI winced
+LILI: Kemeja itu terlalu besar untuk siapa pun di rumah ini. Saat kucoba, tubuhku hampir tenggelam di dalamnya.
+LILI: Baunya hanya debu, tetapi entah kenapa, ada bagian kecil dalam diriku yang berharap bisa mencium aroma seseorang.
+SHOW: LILI default
+LILI: Aku nggak membiarkan diriku memikirkan itu lebih jauh.
+POPUP: hide
+SHOW: LILI winced
+LILI: Lalu foto apa ini? Kenapa disobek-sobek begini? Aku akan menyusunnya kembali.
+
+# ---------------------------------------------------------------- Puzzle: Foto Keluarga Tersobek
+PUZZLE: Chapter3_FotoSobek
+
+# ---------------------------------------------------------------- Foto utuh
+BG: CG Foto Keluarga
+LILI: Jari-jariku terasa canggung saat menyatukan potongan-potongan foto ini.
+LILI: Mama. Will yang masih bayi digendong. Aku kecil. Dan seseorang.
+LILI: Lalu, di tepinya, ada sobekan yang jelas disengaja. Seperti disobek dengan penuh amarah. Tepat di wajah seseorang di foto itu, hingga membuat wajahnya tidak terlihat jelas.
+
+BG: Gudang 
+POPUP: Foto Keluarga
+SHOW: LILI default open mouth
+LILI: “…Siapa yang merobek ini?”
+SHOW: LILI annoyed
+POPUP: hide
+LILI{blur;crack=1}: Suaraku terdengar jauh, seolah berasal dari bawah air.
+LILI{blur;crack=2}: Dering itu mulai terdengar sebelum aku sempat menyelesaikan pikiranku, lebih tajam dari sebelumnya…
+LILI{blur;crack=3}: …. bahkan lebih parah daripada saat menyentuh sisir atau berada di tengah keramaian pasar.
+LILI{blur;crack=4}: Ada sebuah suara. Aku hampir bisa mendengarnya, bukan kata-katanya, melainkan kehangatan suara yang dulu kukenal lebih baik daripada namaku sendiri.
+LILI{blur;crack=5}: Lalu suara itu lenyap secepat kemunculannya, meninggalkan keheningan yang menggema dan rasa logam di tenggorokanku karena terlalu keras menggigit lidah.
+LILI{blur;crack=5}: Aku nggak tahu berapa lama terdiam di lantai gudang sebelum akhirnya bisa bergerak lagi.
+CHOICE: Berteriaklah, keluarkan semua perasaan yang mengganjal => CH3_A #accept | Diam dan tahan semuanya, seperti biasa => CH3_B #reject
+
+# ---- Pilihan A (menerima)
+LABEL: CH3_A
+BG: Gudang
+SHOW: LILI winced open mouth
+LILI: “AAAAAAAAAAAAAAAAHHHHHHHH!!!!!!!”
+LILI: Teriakan kasar dan mengerikan meledak dari mulutku sebelum sempat berpikir.
+SHOW: LILI winced
+LILI: Suaranya memantul di dinding kayu yang sempit dan berdebu. Aku nggak mengucapkan sepatah kata pun.
+LILI: Hanya teriakan yang meluapkan segala hal yang kupendam selama berminggu-minggu, berbulan-bulan, entah berapa lama.
+SHOW: LILI default
+POPUP: Foto Keluarga
+LILI: Setelahnya, tenggorokanku terasa perih dan tanganku gemetar saat memegang foto itu.
+LILI: Aku nggak merasa lebih baik, hanya lebih hampa. Seolah beban yang selama ini kupikul akhirnya sedikit bergeser.
+POPUP: hide
+LILI{sfx=footstep_two_then_stop}: Aku mendengar langkah kaki berhenti di lantai atas. Mungkin Mama, sedang mendengarkan. Namun, tidak ada dari kami yang membahasnya setelah itu.
+GOTO: CH3_LANJUT
+
+# ---- Pilihan B (menolak)
+LABEL: CH3_B
+BG: Gudang
+SHOW: LILI annoyed
+LILI: Aku menutup mulut dengan tangan sebelum sempat berkata apa-apa, menggigit bagian dalam pipi hingga terasa darah.
+LILI: Keheningan ini terasa mengerikan. Rasanya seperti batu tajam yang tertelan, mengganjal di dada, dan menjadi beban yang harus kutanggung sendiri.
+SHOW: LILI winced
+LILI{sfx=footstep_upstairs}: Aku mendengar langkah kaki di lantai atas. Mungkin Mama. Aku menahan napas sampai langkah itu menjauh.
+
+# ---------------------------------------------------------------- Malam hari
+LABEL: CH3_LANJUT
+BG: Kamar Lili Malam Jendela Buka
+ITEM: Foto Keluarga Tersobek
+LILI: Aku nggak tunjukkan foto itu ke siapa pun.
+POPUP: Foto Keluarga
+LILI: Aku hanya duduk dalam gelap, mengusap tepi foto yang robek dengan ibu jari, tepat di bagian yang dulu menampilkan sosok seseorang secara utuh.
+SHOW: LILI default open mouth
+LILI: “Aku nggak ngerti. Aku nggak ngerti apa yang terjadi denganku. Aku sangat — sangat capek untuk berusaha mengerti.”
+LILI: “Ada apa denganmu….kenapa engkau disobek..??”
+
+END: Chapter3

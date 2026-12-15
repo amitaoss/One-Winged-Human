@@ -1,0 +1,507 @@
+# =====================================================================
+#  EPILOG  -  One Winged Human   (Good / Bad / Secret Ending)
+#  Diterjemahkan dari "Naskah Gameplay Detail (EPILOG All Endings)".
+#
+#  Penentuan ending (perintah ENDING):
+#    1. Secret Object ada di kotak "?" inventory         -> SECRET ENDING (pilihan tidak dilihat lagi)
+#    2. Lebih banyak pilihan #accept (Chapter 2-4)       -> GOOD ENDING
+#    3. Lebih banyak pilihan #reject (Chapter 2-4)       -> BAD ENDING
+#  Pilihan Prolog tidak mempengaruhi ending.
+#
+#  Perintah / efek baru di Epilog:
+#    PATTERN: nama_level      mainkan pattern-matching kelopak bunga (Resources/PatternLevels)
+#    BOXTEXT: teks            teks di TENGAH kotak dialog tanpa kotak nama (judul ending)
+#    FADEOUT: detik           seluruh layar memudar & memburam pelan sampai hitam
+#    CREDITS:                 layar credits, lalu game selesai dan kembali ke Main Menu
+# =====================================================================
+
+ENDING: good=EPILOG_GOOD bad=EPILOG_BAD secret=EPILOG_SECRET
+
+# ================================================================ GOOD ENDING
+
+
+LABEL: EPILOG_GOOD
+BGM: bgm_good
+BG: Kamar Lili Dunia Nyata Cermin Normal
+SHOW: LILI_Human default
+LILI: Aneh. Semuanya terasa begitu aneh. Untuk pertama kalinya, aku merasa seperti tenggelam dalam air mataku sendiri.
+LILI: Benar, ini kamarku. Aku berdiri di depan cermin, menatap diriku sendiri.
+SHOW: LILI_Human winced
+LILI: Aku lupa. Hampir lupa. Nggak, aku memang sudah lupa, kan?
+LILI: Aku nggak punya sayap dan nggak bisa terbang. Aku bahkan nggak pernah punya kesempatan untuk belajar.
+LILI: Apa aku masih bisa disebut peri jika nggak bisa terbang? Atau aku hanya manusia biasa yang terus berjuang demi hidup?
+SHOW: LILI_Human default
+LILI: Lucu, bukan? Aku nggak ingat kapan terakhir kali aku menangis sesungguh ini. Bukan tangisan yang kutahan saat menyiapkan sarapan atau yang buru-buru kuhapus sebelum adikku menyadari mataku merah.
+LILI: Hanya… ini. Apa pun namanya.
+BG: CG Tampilan Cermin Dunia Nyata Lili Nangis Nutup Mata
+LILI: “Seharusnya aku nggak—seharusnya aku…bisa lebih baik dari ini. Tapi—”
+LILI: “Aku nggak bisa—kurasa aku nggak bisa. Semua ini terlalu sulit….terlalu berat. Aku nggak ngerti…”
+BG: Kamar Mama Dunia Nyata
+SHOW: LILI_Human default
+LILI: Aku terisak, menghirup aroma yang familiar di kamar ini, dan merasakan hatiku hancur. Suara yang seharusnya ada di sini nggak akan pernah terdengar lagi..
+LILI: Tawa dan pertengkaran yang dulu kuanggap mengganggu kini terasa begitu berharga.
+SHOW: LILI_Human winced
+LILI: Di mana Papa saat aku membutuhkannya? Entah mengapa, aku justru merasa lebih dekat dengannya saat dia nggak ada.
+LILI: Aku sudah nggak bisa mendengar suaranya. Astaga, aku lebih memilih bertengkar dengannya daripada harus menghadapi keheningan ini setiap hari.
+SHOW: LILI_Human winced open mouth
+LILI: “Maaf…Aku sudah berusaha sekuat tenaga. Apa itu cukup, Ma? Apa aku sudah sebaik Papa?”
+LILI: “Apa aku berhasil menjaga keluarga ini seperti Papa dulu? Atau aku hanya berpura-pura agar nggak ada yang sadar bahwa keluarga kami sedang hancur?”
+SHOW: LILI_Human winced
+LILI: Tanpa kusadari, seseorang mendekat dari belakang, lalu memelukku. Dia nggak berusaha menghentikan tangis atau menghilangkan rasa sakitku.
+LILI: Namun, kehangatan pelukannya membuatku gemetar, seolah lantai runtuh dan aku kehilangan pijakan.
+SHOW: MAMA_Human default
+LILI: Bahkan dalam keadaan seperti ini, aku masih memikirkan Mama. Apa dia baik-baik saja? Sudahkah dia makan hari ini? Bukankah seharusnya aku yang memeluknya?
+LILI: Namun, kali ini saja, kubiarkan diriku dipeluk.
+BG: Layar Hitam
+CENTER: Aku membuka mataku. Untuk sekali ini, aku merasa air mata di mataku yang berkilau di ruangan berdebu ini suatu hari akan mekar menjadi bunga.
+CENTER: Itu nggak akan pernah hilang.
+CENTER: Perasaan itu akan selalu melekat, sekeras apa pun kamu mencoba melarikan diri.
+CENTER: Jadi, apa pilihanmu selain menghadapinya? Apa yang sebenarnya kamu harapkan?
+CENTER: Kejam, bukan? Perasaan yang terus tinggal, nggak peduli sekeras apa pun kamu berusaha menghapusnya.
+CENTER: Tapi kamu akan tetap hidup. Kamu harus bertahan, bukan untuk siapa pun, melainkan untuk dirimu sendiri.
+CENTER: Menangislah, berteriaklah. Lakukan apa pun yang membantumu bertahan.
+CENTER: Kamu nggak berlebihan.
+CENTER: Kamu nggak kurang.
+CENTER: Kamu cukup.
+CENTER: Setidaknya, cukup untuk dirimu sendiri.
+BG: Langit Cerah di Tanah Lapang
+SHOW: LILI_Human default
+LILI: Langit biru cerah dan kehangatannya yang menemukanku sedang bersantai di sini. Nggak apa-apa. Beristirahatlah, lalu berlari lagi saat tenagamu pulih.
+LILI: Nggak ada yang salah selama kamu tetap bertahan.
+LILI: Minggu lalu, adikku bertanya apa aku masih ingat tawa Papa.
+LILI: Kujawab ya, meski kini aku lebih ingat wajahnya daripada suaranya.
+BG: Taman dengan bangku taman
+SHOW: LILI_Human default open mouth
+LILI: “Menurutku, yang paling aneh adalah rasanya seperti waktu berhenti.”
+SHOW: LILI_Human winced open mouth
+LILI: “Setiap orang punya cara sendiri menghadapi duka, dan duka nggak akan hilang begitu saja. Rasanya sepi, sesak, seperti ditarik dari segala arah.”
+SHOW: LILI_Human default open mouth
+LILI: “Mungkin ada tahapan dalam berduka bagi sebagian orang, tapi nggak bagiku.”
+LILI: “Aku mungkin sempat menyangkal, sedikit saja, tetapi nggak pernah benar-benar melewati tahapan itu.”
+BG: Viona dan Lili duduk di bangku taman
+LILI: Angin berembus di antara kedua sahabat dalam keheningan panjang. Mata Viona berkaca-kaca mendengar kata-kata sahabatnya.
+LILI: Ia nggak mengalihkan pandangan dari si peri bersayap satu di sampingnya, yang akhirnya menunjukkan kesedihannya setelah sekian lama.
+BG: Taman dengan bangku taman
+SHOW: LILI_Human default open mouth
+LILI: “Kita hanya perlu menemukan cara lain untuk tetap terhubung dengan mereka.”
+LILI: “Sebagai anak perempuan tertua yang seharusnya tahu harus berbuat apa, aku justru merasa paling dekat dengan Papa setelah dia tiada.”
+LILI: “Ironis, ya? Andai saja aku bisa melakukannya lebih baik saat dia masih ada.”
+SHOW: VIONA_Human smile open mouth
+VIONA: “Tapi kamu hebat. Semua pencapaianmu layak dihargai. Kamu menopang semua orang, padahal saat itu kamu sendiri belum tahu cara menopang dirimu.”
+LILI: Aku tertawa kecil sambil memasukkan tangan ke saku jins. Bahkan setelah sekian lama, semua ini masih terasa menyakitkan. Tanpa berkata lagi, aku duduk di tepi bangku.
+SHOW: LILI_Human default open mouth
+LILI: “Sudah waktunya untuk konselingku. Ayo”
+SHOW: VIONA_Human RAE open mouth
+VIONA: “Oh? Ini sebuah pencapaian lagi.”
+BG: Langit Biru Cerah
+LILI: Saat langit cerah dan angin berbisik lembut, terkadang aku merasa bersalah karena bisa merasa begitu ringan, seolah kebahagiaan ini mengkhianati duka yang seharusnya masih kurasakan.
+BG: Ruang Tunggu Konseling
+SHOW: VIONA_Human RAE open mouth
+VIONA: “Lili, aku melihat sebuah papan yang dipenuhi sticky notes di sana. Ayo, kita lihat!”
+BG: Ruang Tunggu Konseling
+SHOW: VIONA_Human RAE open mouth
+VIONA: “Sebelum konseling, gimana kalau kita mampir dulu ke kedai kopi dekat sini?”
+SHOW: VIONA_Human smile open mouth
+VIONA: “Kamu tahu, kan, kedai yang hafal kalau kamu suka kopi manis!”
+SHOW: LILI_Human default open mouth
+LILI: “Oh iya, kedai yang dulu Papa-ku sering menyuruhku membelikan kopi untuknya.”
+SHOW: LILI_Human default
+LILI: Papa selalu bilang aku sengaja membuat kopinya terlalu manis.
+LILI: Aku nggak pernah bilang bahwa aku sengaja, karena aku suka melihat ekspresinya saat seperti itu.
+SHOW: VIONA_Human smile open mouth
+VIONA: “Iya, ayo!”
+BG: CG Lili dan Viona meninggalkan ruang tunggu
+BOXTEXT: GOOD ENDING
+BGM: bgm_credits
+CREDITS:
+
+# ================================================================ BAD ENDING  ("THE LOOP")
+# Diterjemahkan dari narasi "Bad Ending" (ENGLISH-INDO SCRIPT.docx).
+# Aturan teks:
+#   - tanpa nama di docx  = monolog/batin Lili  -> "LILI: teks"  (tanpa kutip -> miring, tanpa kotak nama)
+#   - dengan nama di docx = dialog              -> "NAMA: “teks”" (pakai kutip, ada kotak nama, tidak miring)
+#   - Scene 5 & 6 = LOOP persis dengan Prolog (dunia peri): BG, sprite peri (LILI / VIONA), dan teks diambil dari Prolog.
+#   - BG yang tidak disebut di docx = Layar Hitam. BG baru yang belum ada di GameDatabase = placeholder (nanti gambarnya kamu isi).
+#   - Catatan mekanik (UI cermin tertutup kain, inventory memudar, hidden counter, achievement) belum ada perintahnya: ditulis sebagai komentar #.
+
+LABEL: EPILOG_BAD
+BGM: bgm_bad
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+LILI: Kedua mataku menggelincir dari kaca sebelum kata-kata dapat selesai terangkaikan.
+LILI: Aku tidak memilih melakukan itu. Tubuhku hanya… melakukannya, sebagaimana yang sudah dipelajarinya untuk melakukan segala hal akhir-akhir ini. Tarik kembali. Tutup pintunya. Jangan lihat.
+SHOW: LILI_Human default open mouth
+LILI: “Tidak.”
+SHOW: LILI_Human default
+LILI: Kata itu hadir dengan kecil. Kemudian lagi, lebih yakin, seolah-olah aku mengajarkannya kepada diriku.
+SHOW: LILI_Human default open mouth
+LILI: “Tidak. Aku capek. Aku belum tidur. Semua ini sebatas itu.”
+
+# [SFX: nafas panjang, lalu hening]  (SFX belum ada di database)
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: LILI_Human default
+LILI: Aku mengambil kainnya dari kasurku dan melapisi kain itu menutup cerminnya, dari sudut ke sudut, sampai retakannya hilang dan cuma ada sebuah persegi panjang abu-abu bersandar di pojok ruanganku.
+LILI: Nah. Lebih baik.
+# [Mechanic note: Cermin retak di UI tertutup kain. Player tidak bisa tap lagi. Tooltip: "Nothing to see here."]
+
+# ---------------------------------------------------------------- Scene 1 — Perubahan Pertama
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: LILI_Human default
+LILI: Aku menunggu sesuatu terjadi. Tak ada apa-apa.
+LILI: Aku meraih atas terbiasa untuk menyelip rambutku ke belakang telinga.
+LILI: Ujung jariku mengenai sesuatu.
+# [Stage 1: CG close-up telinga Lili, ujung runcing muncul sedikit] (karakter otomatis tersembunyi saat BG berganti ke CG)
+# (Mechanic note: tiap perubahan fisik muncul bertahap di sprite Lili. Stage 1 = ujung telinga mulai runcing. Stage 2 = rambut kembali pendek khas fairy. Stage 3 = sayap cacat muncul di punggung.)
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+LILI: Sebuah pucuk. Kecil. Lembut di pinggirnya. Tak asing dengan cara yang membuat perutku terkejut dan dadaku lega pada waktu yang sama.
+LILI: “…Lihat ‘kan?”
+LILI: Aku tertawa. Tawanya kering, dan bersuara pecah.
+LILI: “Ya ‘kan. Aku sudah bilang. Cuma capek.”
+
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: LILI_Human default
+LILI: Aku tak hiraukan ikalnya. Aku tidak memikirkan cerminnya, atau bagaimana semuanya tidak ada perbaikan. Semua itu cuma menungguku untuk berhenti melihat.
+LILI: Aku beri tahu diriku hal itu, dan aku percaya.
+
+# ---------------------------------------------------------------- Scene 2 — Pintu Kamar Mama
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: MAMA_Human default open mouth
+MAMA: “Lili? Kamu bangun awal sekali hari ini..”
+SHOW: LILI_Human default
+LILI: Aku berbalik badan. Mama berdiri di jalan pintu. Matanya beralih dari wajahku ke cermin yang ditutup. Pandangan itu melekat sedikit lebih lama.
+SHOW: LILI_Human default open mouth
+LILI: “Pagi, Mama.”
+SHOW: MAMA_Human default open mouth
+MAMA: “…Lili. Apa yang di bawah kainnya?”
+CHOICE: Bukan apa-apa. Benda berdebu. => BAD_MOM_A | Ma… apakah aku selalu seperti ini sebelumnya? => BAD_MOM_B
+
+# ---- Pilihan A: "Nothing. It was dusty."
+LABEL: BAD_MOM_A
+SHOW: LILI_Human default open mouth
+LILI: “Bukan apa-apa. Benda berdebu.”
+SHOW: MAMA_Human default open mouth
+MAMA: “…Baiklah.”
+SHOW: MAMA_Human default
+LILI: Dia tidak mendesak. Dia tidak pernah lagi begitu. Sesuatu di wajahnya rileks, lega, dan kelegaan itu nyeri dilihat, jadi aku menatap lantai.
+GOTO: BAD_MOM_END
+
+# ---- Pilihan B: "Mom… was I always like this?"
+LABEL: BAD_MOM_B
+SHOW: LILI_Human default open mouth
+LILI: “Ma… apakah aku selalu seperti ini sebelumnya?”
+SHOW: MAMA_Human default
+LILI: Mama termenung sesaat. Tangannya menggenggam lebih erat pada kusen pintunya.
+SHOW: MAMA_Human default open mouth
+MAMA: “…Kamu Lili-ku. Tentu saja kamu dirimu.”
+SHOW: MAMA_Human default
+LILI: Itu bukan sebuah jawaban. Tidak akan pernah menjadi jawabannya. Aku menekan pertanyaannya bagai batu dan mengangguk, dan Mama menghela seakan-akan dia sudah menahan napas tersebut berminggu-minggu.
+# (Kedua pilihan konvergen. Perbedaannya hanya di narasi kecil. Pilihan B menambah 1 poin hidden counter "Almost Asked" untuk achievement di ending. — belum ada perintahnya)
+
+LABEL: BAD_MOM_END
+# [Perubahan Stage 2: sprite Lili — rambut kembali pendek]
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: LILI_Human default
+LILI: Setelahnya, ketika aku membasuh wajahku, tanganku berlepas dengan sehelai rambut. Pendek. Lurus. Ringan, menyerupai potongan macam peri yang sudah kukenakan selama yang aku ingat.
+LILI: Aku tidak mengingat rambutnya panjang.
+LILI: Aku tak ingat rambut ini pernah panjang.
+LILI: Tanpa perlu terlalu banyak meributkan kusut, tidak memerlukan sisir lagi.
+LILI: Jari-jariku menyapu lewat dari atas ke ujung helai rambut dalam gerakan halus, hampir sama sekali tanpa hambatan.
+LILI: Terantuk dengan sebuah kusut yang cukup merepotkan, aku nyaris menariknya paksa di saat suatu suara singgah.
+LILI: Lirihnya ialah nada yang akrab, menarik pelan dari balik benakku untuk menyarankanku.
+LILI: Sedikit demi sedikit, dia mengarahkan dan aku ikuti, menguraikan simpul kusutnya terpisah agar membuat jalur untuk jari-jariku.
+LILI: Dia?
+LILI: Mungkin perasaanku saja, menempatkan kualitas asal pada suara itu.
+LILI: Aku bersenandung samar sendirian, suaraku sekarang selaras dengan melodi dari jauh yang pernah dilantunkan kepadaku.
+
+# ---------------------------------------------------------------- Scene 3 — Benda-Benda yang Menghilang
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: LILI_Human default
+LILI: Aku beranjak untuk menyiapkan semua barang lagi, seperti yang kulakukan semalam. Bukti. Sidang yang cuma aku seorang hadiri.
+LILI: Mejanya kosong.
+LILI: Tak ada sisir. Tak ada foto. Tak ada akta kematian. Tak ada sayap kayu kecil.
+SHOW: LILI_Human default open mouth
+LILI: “…Hah.”
+SHOW: LILI_Human default
+LILI: Perutku bergejolak, sekali. Lalu tentram, ibarat perahu yang memilih untuk tidak jatuh terbalik.
+SHOW: LILI_Human default open mouth
+LILI: “Aku pasti sudah menyimpannya.”
+# [Mechanic: Inventory UI menampilkan item satu per satu memudar jadi siluet abu-abu. Player tidak bisa membuka detail item. Tooltip: "You don't remember what this was."]
+
+BG: Ruang Makan Dunia Nyata
+LILI: Makan malam yang sunyi. Suara sendok-sendok berdenting memenuhi apa pun keheningan yang kami tinggalkan.
+# (Teks asli: "~~Empat~~Tiga mangkuk-mangkuk" = angka empat dicoret lalu diganti tiga. Teks di game tidak mendukung coretan, jadi ditulis begini.)
+LILI: Aku merapikan mejanya. Empat… tiga mangkuk-mangkuk.
+LILI: Kedua tanganku tidak ragu-ragu, bahkan tak meninggalkan ruang untuk jeda paling sedikit.
+LILI: Aku menyadari itu, jauh di belakang dari dalam kepalaku, dan kuletakkan pikiran tersebut perlahan sekali, bagai bayi tertidur, dan berjingkat menjauhinya.
+# (Penting: di playthrough sebelumnya, player mungkin memilih memindahkan mangkuk ke-4 atau membiarkannya. Di sini, pilihan itu hilang. Lili tidak memilih apa-apa. Tidak ada tombol choice, player cuma menekan "Continue".)
+
+# ---------------------------------------------------------------- Scene 4 — Will
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: WILL_Human default open mouth
+WILL: “Kakak… kamu sakit?”
+SHOW: LILI_Human default open mouth
+LILI: “Enggak. Capek aja.”
+SHOW: WILL_Human default open mouth
+WILL: “Kamu udah bilang begitu setiap hari.”
+SHOW: LILI_Human default open mouth
+LILI: “Karena benar setiap hari. Tidur, Will.”
+SHOW: LILI_Human default
+LILI: Dia memandangiku, mempertimbangkan sesuatu. Kemudian dia berbaring kembali.
+
+# [Perubahan Stage 3: sprite Lili — sayap cacat muncul di punggung, setengah terlipat, jelas terlihat saat Lili berdiri membelakangi kamera]
+BG: CG Cermin Retak Pantulan Lili Manusia
+LILI: Aku merasakannya sebelum melihatnya. Beban tua yang familier, menyeret di balik tulang belikatku. Berat. Setengah tidak berguna. Milikku.
+LILI: Aku seharusnya ngeri.
+LILI: Justru, lututku lemas dari sesuatu yang dekat dalam keringanan.
+LILI: “(berbisik pada diri sendiri) Kamu di sini.”
+LILI: Ini salah. Aku tahu itu salah. Tapi itu sudah lama kukenal, dan yang akrab itu sangat lebih mudah dipikul.
+
+BG: CG Cermin Retak Pantulan Lili Manusia
+LILI: Melampaui malam yang muda, aku menyelinap ke tempat tidurku.
+LILI: Tubuhku yang lelah menyatu mulus dengan kasur.
+LILI: Tak lama kemudian, rasa lelah itu mengeret kelopak mataku tertutup.
+SHOW: PAPA burem
+LILI: Aku hampir tak merasakan selimut menyisipiku dengan tangan seseorang.
+LILI: Tangan yang menangkup dahiku terasa lebih teguh dibandingkan tangan Ibu atau Will, mengelus kepalaku dan membawaku perlahan tertidur sambil tangan itu memudar.
+LILI: Di pagi hari, aku sudah bersiap-siap pergi, melewati sesuatu yang tertutup kain dan meninggalkan dari satu ruang ke yang lain sampai aku tiba di teras.
+LILI: Sebuah keranjang berada di dekat pintu. Berat. Aku memanggulnya di bahu tanpa melihat ke dalam.
+LILI: Aku keberatan mengambil langkah selanjutnya, merasa seperti melupakan sesuatu.
+LILI: Aku sudah bilang ke baik Mama maupun Will bahwa aku akan pergi keluar, tapi apa lagi...?
+LILI: Menyesuaikan posisi keranjang yang kubawa di bahu, dari bahuku satunya ada sebuah tangan, bukan dari siapa pun di rumah itu.
+LILI: Namun, tepukan tangan yang memberi semangat itu mendorong langkahku untuk kembali berjalan.
+SHOW: PAPA burem2
+???: “... ...”
+LILI: Dari balik punggungku, aku mendengar gumam-gumam menyamai suara yang selama ini kudengar. Jadi aku berjalan maju dan menoleh ringan dengan anggukan.
+LILI: Aku bebas untuk terbang lebih tinggi sekarang diiringi sosok tersebut melihatku pergi, dari ujung mataku.
+LILI: Mengisi celah yang sesuai dengan foto berpecah yang kulihat sebelumnya, aku bisa tahu bahkan melalui penampilannya yang kabur dengan senyuman menyetujui, itu adalah dukungan untuk kuterima.
+SHOW: PAPA burem3
+LILI: Lagi pula, aku terus hidup.
+LILI: Setelah menerima pesannya.
+
+# ---------------------------------------------------------------- Scene 5 — Trail, Pagi Berikutnya  (LOOP: persis dengan Prolog)
+# Dunia peri lagi: sprite LILI & VIONA (versi peri) dan teks Prolog dipakai ulang tanpa perubahan.
+BG: Langit Biru Cerah di Pagi Hari
+LILI: Langit sangat cerah saat aku keluar. Terlalu menyilaukan untuk kulit, tapi setidaknya lebih nyaman karena angin.
+LILI: Aku bisa mendengar suara jangkrik, tawa, dan kepakan sayap.
+LILI: …Suara kepakan sayap, ya.
+
+BG: Jalanan di Pagi Hari
+# [CG/sprite Viona tersenyum cerah — ekspresi & pose sama dengan Prolog Route B]
+SHOW: VIONA smile open mouth
+VIONA: “Lili, sudah ku duga akan melihatmu di sini! Mau ke pasar, kan?”
+SHOW: LILI default open mouth
+LILI: “…Viona.”
+SHOW: VIONA smile open mouth
+VIONA: “Ya?”
+SHOW: LILI default
+LILI: Aku memandanginya untuk waktu yang lama. Dia memiringkan kepalanya, dan senyumannya tidak berkutik.
+# (Mechanic note: Lili ada di titik ini, loop reset. Dialog Viona dipakai ulang dari Prolog tanpa perubahan satu kata pun. Player yang sudah pernah main akan sadar.)
+SHOW: LILI default open mouth
+LILI: “Bukan apa-apa. Ayo pergi.”
+SHOW: VIONA smile open mouth
+VIONA: “Wah, kebetulan sekali, aku juga bertujuan ke sana!”
+SHOW: LILI default
+LILI: Aku tahu dia sudah ke sana sedari pagi. Aku tak memberitahunya kali ini.
+
+# [Backsound: langkah kaki di jalan setapak, 6 detik hening, lalu SFX pulse ungu samar (SFX pulse belum ada di database)]
+LILI{sfx=stepping;silent=6}: ……..
+LILI: Setiap langkah, keranjangnya semakin berat.
+LILI: Aku tidak lihat ke dalam.
+LILI: Aku takkan pernah lagi lihat.
+
+# ---------------------------------------------------------------- Scene 6 — Final / Loop Reset  (teks identik dengan Prolog, kata per kata)
+BG: Layar Hitam
+CENTER: Entah kenapa, setelah berusaha sekuat mungkin buat nggak tenggelam, aku tetap aja akhirnya jatuh
+
+BG: CG Kaki Lili
+LILI: Dan aku tetap saja melukai kakiku sendiri, seperti biasanya. 
+LILI: Padahal, kupikir aku sudah tahu caranya, tapi ternyata belum. Bahuku masih terasa begitu berat, dan kakiku masih perih setiap kali menginjak batu yang kutemukan.
+
+BG: CG Mata Lili
+LILI: Lagipula, nggak ada cara lain untuk bertahan hidup. Hatiku terasa berat, kepalaku berdenyut...
+LILI: ...dan perutku terasa bergejolak karena lapar sampai rasanya ingin muntah.
+LILI: Nggak pernah menyangka hidup akan terasa seberat ini…
+LILI: Haha, mungkin aku memang skill issue.
+LILI: Tapi ketika sayap yang seharusnya membuat segalanya jadi lebih mudah tiba-tiba lepas dari pundakku, sementara sayap yang ‘cacat’ itu pun nggak cukup kuat untuk melakukannya…
+LILI:...lalu apa yang bisa ku lakukan?
+
+BG: Layar Hitam
+CENTER: Nyerah?...Rasanya ingin…
+CENTER: Haruskah aku??? Nggak mungkin sekarang…
+CENTER: Nggak sekali, dan mungkin nggak akan sama sekali…
+# Satu-satunya tambahan dari Prolog: teks kecil "Day 2." sepersekian detik sebelum fade out
+# (belum ada perintah teks kecil di pojok layar, jadi sementara pakai CENTER)
+CENTER: Day 2.
+
+# [CG Closing — tangan Lili menggenggam sisi keranjang. Di sela jarinya, nyaris tak terlihat, sebuah taring kecil berdebu mengintip dari balik penutup keranjang. Kamera zoom out, lalu layar menjadi gelap.]
+BG: Keranjang Nutup di Jalan
+FADEOUT: 2
+BG: Layar Hitam
+CENTER: BAD ENDING
+# [END OF ENDING — "THE LOOP"]
+# [Achievement: Familiar Weight — You chose comfort over memory.]  (belum ada sistem achievement)
+# [Credit. The gallery stays empty.]  -> tidak ada perintah GALLERY di ending ini
+CREDITS:
+
+
+# ================================================================ SECRET ENDING
+
+
+
+LABEL: EPILOG_SECRET
+BGM: bgm_secret
+BG: Taman Bunga Siang Hari
+LILI: Taman ini terasa tenang hari ini. Bukan sunyi, hanya tenang.
+LILI: Angin berembus di antara rerumputan, suara obrolan terdengar dari kejauhan, dan dedaunan bergemerisik lembut.
+LILI: Aku berdiri di tengah hamparan bunga, memandang sekeliling. Ada bunga kuning, biru, dan beberapa yang tak kukenal.
+BG: Taman Bunga Siang Hari 2
+LILI: Lalu, kelopak putih mulai berjatuhan dari langit. Satu demi satu, melayang sebelum mendarat di rumput dekat kakiku.
+LILI: Aku menengadah. Semakin banyak kelopak yang jatuh.
+BG: Taman Bunga Siang Hari 2
+SHOW: LILI_Human default open mouth
+LILI: “…Bunga apa ini?”
+SHOW: LILI_Human default
+LILI: Aku melangkah mengikuti jejak kelopak bunga.
+LILI: Ada sesuatu yang terasa akrab, bukan karena mengingatkanku pada momen tertentu, melainkan seperti berdiri di tepi kenangan—cukup dekat untuk melihatnya, tapi terlalu jauh untuk menyentuhnya.
+BG: CG Lili Jongkok Memungut Kelopak Bunga
+LILI: Aku berjongkok dan memungut satu kelopak. Rasanya lembut di antara jari-jariku. Kubalikkan, tetapi tak ada apa-apa selain warna putih.
+LILI: Kelopak lain berjatuhan di samping tanganku. Aku kembali menatap ladang itu. Terlalu banyak kelopak berserakan hingga aku tak tahu dari mana asalnya.
+BG: Taman Bunga Siang Hari 2
+SHOW: LILI_Human default open mouth
+LILI: “Dari bunga apa semua kelopak ini berasal?”
+SHOW: LILI_Human default
+LILI: Entah kenapa, aku merasa seharusnya tahu. Seolah dulu aku pernah tahu, pernah diberi tahu. Tapi jawabannya tetap nggak dapat.
+
+# ---- Pattern-matching kelopak bunga lili
+PATTERN: Epilog_PetalMatching
+
+BG: Taman Bunga Siang Hari 2
+POPUP: Kelopak Lily
+LILI: Kelopak terakhir jatuh. Sesaat, nggak terjadi apa-apa.
+LILI: Lalu—sebuah aroma lembut, manis, dan akrab.
+POPUP: hide
+BG: CG Wajah Lili menutup mata
+LILI: Jari-jariku membeku.
+LILI: Taman itu lenyap.
+BG: Layar Hitam
+CENTER: 2 tahun lalu…
+BG: Taman Bunga Flashback
+LILI: Sinar matahari terasa lebih hangat dan segalanya lebih cerah. Aku merasa jauh lebih kecil.
+LILI: Kakiku menyentuh rumput saat berdiri di samping seseorang yang tangannya menggenggam tanganku erat.
+LILI: Suara seorang pria terdengar akrab dan hangat, tetapi juga terasa aneh. Terlalu mekanis, terlalu asing, nggak seperti dirinya.
+SHOW: PAPA default open mouth
+PAPA: “Lihat, Lili!”
+POPUP: Lily Putih
+SHOW: LILI_Human default open mouth
+LILI: “Apa itu?”
+SHOW: PAPA default open mouth
+PAPA: “Bunga lily.”
+SHOW: LILI_Human default open mouth
+LILI: “Bunga lily?”
+SHOW: PAPA default open mouth
+PAPA: “Ya..”
+PAPA: “Mama-mu sangat suka bunga ini.”
+SHOW: LILI_Human default open mouth
+LILI: “Mama menyukai bunga lily?”
+SHOW: PAPA default open mouth
+PAPA: “Ya, itulah mengapa aku memberimu nama Lili.”
+SHOW: LILI_Human winced open mouth
+LILI: “Jadi Papa menamaiku dengan nama bunga?”
+SHOW: PAPA smile
+LILI: Selama beberapa detik, ia hanya tersenyum…
+POPUP: hide
+SHOW: PAPA default open mouth
+PAPA: “Bukan hanya sekedar bunga.”
+PAPA: “Mama-mu sangat suka lily sejak lama sekali sebelum kamu lahir.”
+SHOW: LILI_Human default
+LILI: “Jadi..intinya aku tetap sebuah bunga?”
+SHOW: PAPA smile open mouth
+PAPA: “Mungkin iya. Hahahahahahahaha.”
+SHOW: PAPA default open mouth
+PAPA: “Tapi kamu adalah lily kesayangan kami.”
+SHOW: LILI_Human default
+LILI: “Ada-ada saja, Papa.”
+SHOW: PAPA smile
+PAPA: “Hahahahahaha.”
+SHOW: PAPA smile open mouth
+PAPA: “Tapi sangat cocok untukmu, nak.”
+SHOW: PAPA default
+LILI: Angin berembus melewati bunga-bunga, menggoyangkan kelopak putihnya. Sesaat, segalanya terasa aman, hangat, dan utuh.
+SHOW: PAPA default open mouth
+PAPA: “Ingatlah, Lili.”
+PAPA: “Entah sejauh apa engkau pergi, kamu akan selalu mempunyai tempat untuk pulang.”
+FADEOUT: 4
+BG: Layar Hitam
+CENTER: Lalu kenangan itu memudar…
+BG: Taman Bunga Sore Hari
+SHOW: LILI_Human default
+LILI: Aku membuka mata. Kembali ke keadaan nyata saat ini.
+LILI: Ladang bunga itu masih ada, kelopak-kelopak masih berjatuhan.
+LILI: Tapi kini aku tahu.
+SHOW: LILI_Human default open mouth
+POPUP: Kelopak Lily
+LILI: “…Lily.”
+LILI: “Itulah diriku”
+SHOW: LILI_Human default
+LILI: Dadaku terasa sakit. Bukan karena lupa, melainkan karena akhirnya aku ingat.
+LILI: Aku ingat dia.
+LILI: Aku ingat Papa.
+LILI: Tiba-tiba, aku begitu merindukannya hingga sulit bernapas.
+SHOW: LILI_Human default open mouth
+LILI: “Aku merindukannya…”
+SHOW: MAMA_Human default open mouth
+MAMA: “Aku juga…”
+POPUP: hide
+SHOW: LILI_Human default
+LILI: Aku berbalik.
+LILI: Mama berdiri hanya beberapa langkah dariku.
+LILI: Will di sebelahnya.
+SHOW: WILL_Human default open mouth
+WILL: “Kami mencarimu sejak tadi, kak.”
+SHOW: LILI_Human default open mouth
+LILI: “Oh, maaf…”
+SHOW: MAMA_Human default open mouth
+MAMA: “Kamu nggak harus bilang maaf…”
+SHOW: LILI_Human default open mouth
+LILI: “Ma, apakah Papa suka bunga lily?”
+SHOW: MAMA_Human default open mouth
+MAMA: “Ya, dia suka…”
+SHOW: MAMA_Human smile
+LILI: Mama tersenyum. Senyuman yang terlihat seperti menyembunyikan rasa sakit.
+SHOW: LILI_Human default open mouth
+LILI: “Kata Papa, Mama sangat menyukai itu…”
+SHOW: MAMA_Human default open mouth
+MAMA: “Ah, dia selalu ingat itu selama bertahun-tahun…”
+MAMA: “Kamu merindukannya?”
+SHOW: LILI_Human default open mouth
+LILI: “Lebih dari yang ku kira…”
+SHOW: MAMA_Human default open mouth
+MAMA: “Nggak masalah. Kamu nggak harus berhenti merindukannya hanya karena waktu sudah berlalu..”
+SHOW: WILL_Human default open mouth
+WILL: “Kami juga kangen Papa, kak. Jadi kakak nggak sendirian”
+SHOW: LILI_Human default open mouth
+LILI: “Aku tahu…”
+SHOW: MAMA_Human default open mouth
+MAMA: “Ayo..”
+SHOW: LILI_Human default open mouth
+LILI: “Ayo ke mana?”
+SHOW: MAMA_Human default open mouth
+MAMA: “Pulang..”
+SHOW: WILL_Human default open mouth
+WILL: “Yang terakhir sampai rumah cuci piring ya, kak!”
+SHOW: LILI_Human winced open mouth
+LILI: “Hei!”
+SHOW: MAMA_Human default open mouth
+MAMA: “Will!”
+SHOW: WILL_Human default open mouth
+WILL: “Apa?”
+SHOW: LILI_Human winced open mouth
+LILI: “Kamu curang ih!”
+SHOW: WILL_Human default open mouth
+WILL: “Aku lebih cepat. Haha!”
+SHOW: LILI_Human default
+LILI: Suara mereka memudar saat kami meninggalkan ladang bunga. Aku menoleh untuk terakhir kalinya. Kelopak-kelopak putih masih berjatuhan.
+LILI: Entah mengapa, kali ini kelopak itu nggak terasa seperti kehilangan, melainkan sesuatu yang akhirnya kuingat kembali.
+BG: Lily Flowers
+BOXTEXT: Secret Ending
+BGM: bgm_credits
+CREDITS:

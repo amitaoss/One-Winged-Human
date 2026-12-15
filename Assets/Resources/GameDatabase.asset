@@ -1,0 +1,1008 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b91d3630dd2d23e4c81bf1e296feb875, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: 
+  backgrounds:
+  - name: Layar Hitam
+    sprite: {fileID: 21300000, guid: 919f3d5186512d14eba9f423a775e35d, type: 3}
+    placeholderColor: {r: 0, g: 0, b: 0, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Kaki Lili
+    sprite: {fileID: 21300000, guid: 2545fd660101bd34eb3c970348ae7229, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.82124996, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Mata Lili
+    sprite: {fileID: 21300000, guid: e91d98254dca808409c36758a5a5497c, type: 3}
+    placeholderColor: {r: 0.9, g: 0.8685, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili
+    sprite: {fileID: 21300000, guid: a3ebf1f48be78f94b80bd3b7f416d8a9, type: 3}
+    placeholderColor: {r: 0.9, g: 0.81075, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Cermin Menampilkan Wajah Lelah Lili
+    sprite: {fileID: 21300000, guid: 2c8f893d374a52f4c84366563e4d8530, type: 3}
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.85274994, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Langit Biru Cerah di Pagi Hari
+    sprite: {fileID: 21300000, guid: 548e37f4a6ff5f241a8621988e958467, type: 3}
+    placeholderColor: {r: 0.9, g: 0.65325, b: 0.585, a: 1}
+    pan: 1
+    panSeconds: 10
+    panZoom: 1.15
+    panLoop: 0
+  - name: Jalanan di Pagi Hari
+    sprite: {fileID: 21300000, guid: 0ebe9c6c333f4f0469ea66b491b55b98, type: 3}
+    placeholderColor: {r: 0.585, g: 0.85800004, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Keranjang Terbuka berisi Gigi
+    sprite: {fileID: 21300000, guid: a256db568db29a5449da73248a77d72a, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.627, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Keranjang Terbuka Sudah Kosong
+    sprite: {fileID: 21300000, guid: ff6fba069dae3184ab44c0f929094dc5, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Wajah Viona sedang menatap
+    sprite: {fileID: 21300000, guid: 22f97b9d39f98e24884023330863c772, type: 3}
+    placeholderColor: {r: 0.9, g: 0.82124996, b: 0.585, a: 1}
+    pan: 1
+    panSeconds: 10
+    panZoom: 1.15
+    panLoop: 1
+  - name: CG Keranjang
+    sprite: {fileID: 21300000, guid: 5c8282fb1b4863b4e965b3b13c6c3aa1, type: 3}
+    placeholderColor: {r: 0.8265, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Pasar dari Pemandangan Atas
+    sprite: {fileID: 21300000, guid: 7d1b85856536e534e850c28790644bed, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.77925, a: 1}
+    pan: 2
+    panSeconds: 10
+    panZoom: 1.15
+    panLoop: 0
+  - name: Pasar Ramai
+    sprite: {fileID: 21300000, guid: 7d1b85856536e534e850c28790644bed, type: 3}
+    placeholderColor: {r: 0.71099997, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Bagian Dalam Pasar
+    sprite: {fileID: 21300000, guid: cea6a63be8688ff4faa938e41e56b6d4, type: 3}
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.76874995, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kios Perhiasan
+    sprite: {fileID: 21300000, guid: ef3fa5f6a3808cb4286150ebdb036678, type: 3}
+    placeholderColor: {r: 0.9, g: 0.795, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Pasar Ramai Ada Ayah Peri
+    sprite: {fileID: 21300000, guid: 30f0550055e4b964896d4742a21ed157, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.81075, a: 1}
+    pan: 2
+    panSeconds: 10
+    panZoom: 1.2
+    panLoop: 1
+  - name: Pasar Sepi
+    sprite: {fileID: 21300000, guid: 7d1b85856536e534e850c28790644bed, type: 3}
+    placeholderColor: {r: 0.62175006, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Keranjang Gigi dan Sayuran
+    sprite: {fileID: 21300000, guid: 1d05e065da6bc6f4fae6b71db283c2ee, type: 3}
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.75299996, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Sunset di Ladang Bunga
+    sprite: {fileID: 21300000, guid: c099ee834dfbe3442896769b86fe3953, type: 3}
+    placeholderColor: {r: 0.9, g: 0.7215, b: 0.585, a: 1}
+    pan: 1
+    panSeconds: 10
+    panZoom: 1.15
+    panLoop: 0
+  - name: Jalanan di Malam Hari
+    sprite: {fileID: 21300000, guid: e166fb148cc9b1d4bb0c5926222e2a6f, type: 3}
+    placeholderColor: {r: 0.60075, g: 0.585, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Depan Rumah Lili
+    sprite: {fileID: 21300000, guid: 4e22f556238df63488427acb902ac5a2, type: 3}
+    placeholderColor: {r: 0.8685, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Dalam Rumah Lili Malam
+    sprite: {fileID: 21300000, guid: 948e2c113c811cf4188ade8ba99601d5, type: 3}
+    placeholderColor: {r: 0.86324996, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Meja Rias Mama
+    sprite: {fileID: 21300000, guid: 0a3fe1ebee84a484d98c52edf52304c1, type: 3}
+    placeholderColor: {r: 0.9, g: 0.67425, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Tangan besar dan tangan kecil dan sisir
+    sprite: {fileID: 21300000, guid: 0a3fe1ebee84a484d98c52edf52304c1, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.78449994, a: 1}
+    pan: 1
+    panSeconds: 10
+    panZoom: 1.15
+    panLoop: 1
+  - name: CG Sepasang sayap besar memeluk sosok kecil
+    sprite: {fileID: 21300000, guid: 0a3fe1ebee84a484d98c52edf52304c1, type: 3}
+    placeholderColor: {r: 0.585, g: 0.8737499, b: 0.9, a: 1}
+    pan: 2
+    panSeconds: 10
+    panZoom: 1.15
+    panLoop: 1
+  - name: Kamar Mama
+    sprite: {fileID: 21300000, guid: 0a3fe1ebee84a484d98c52edf52304c1, type: 3}
+    placeholderColor: {r: 0.585, g: 0.74775, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Ruang Makan
+    sprite: {fileID: 21300000, guid: 0d4fbc8eb4d5d2746a83221f26b18cce, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.67950004, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Meja Makan Dengan Mangkuk Extra
+    sprite: {fileID: 21300000, guid: 0d4fbc8eb4d5d2746a83221f26b18cce, type: 3}
+    placeholderColor: {r: 0.86324996, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Meja Makan Berkurang Satu Mangkuk
+    sprite: {fileID: 21300000, guid: 4716971f6f9e25f4d9a088d08bbd6ba3, type: 3}
+    placeholderColor: {r: 0.60599995, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Tempat Tidur Lili Jendela Malam
+    sprite: {fileID: 21300000, guid: a3ebf1f48be78f94b80bd3b7f416d8a9, type: 3}
+    placeholderColor: {r: 0.89475, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Puzzle Foto Keluarga
+    sprite: {fileID: 0}
+    placeholderColor: {r: 0.2732507, g: 0.2732507, b: 0.2884097, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili jendela pagi
+    sprite: {fileID: 21300000, guid: a3ebf1f48be78f94b80bd3b7f416d8a9, type: 3}
+    placeholderColor: {r: 0.9, g: 0.59025, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Cermin Retak Kamar Lili
+    sprite: {fileID: 21300000, guid: 5ef95e05dd5358b489f9b5807cfc47af, type: 3}
+    placeholderColor: {r: 0.585, g: 0.69000006, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Telinga Lili
+    sprite: {fileID: 21300000, guid: 5ef95e05dd5358b489f9b5807cfc47af, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.69525, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 1
+  - name: CG Punggung Lili
+    sprite: {fileID: 21300000, guid: 5ef95e05dd5358b489f9b5807cfc47af, type: 3}
+    placeholderColor: {r: 0.6375, g: 0.9, b: 0.585, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Ruang Tengah
+    sprite: {fileID: 21300000, guid: 948e2c113c811cf4188ade8ba99601d5, type: 3}
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.82124996, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Gudang
+    sprite: {fileID: 21300000, guid: 8c9f254f7e77bbe44a18bacd46859da6, type: 3}
+    placeholderColor: {r: 0.65325, g: 0.585, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Foto Keluarga
+    sprite: {fileID: 21300000, guid: 5c01624ce84c28b4f8702e3702eb6faf, type: 3}
+    placeholderColor: {r: 0.9, g: 0.66375, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Gudang dengan foto keluarga di tengah
+    sprite: {fileID: 21300000, guid: 5c01624ce84c28b4f8702e3702eb6faf, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.837, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili Malam Jendela Buka
+    sprite: {fileID: 21300000, guid: a3ebf1f48be78f94b80bd3b7f416d8a9, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.88425004, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Password Locked Box
+    sprite: {fileID: 0}
+    placeholderColor: {r: 0.55, g: 0.55, b: 0.57, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Tempat Tidur Lili
+    sprite: {fileID: 21300000, guid: a3ebf1f48be78f94b80bd3b7f416d8a9, type: 3}
+    placeholderColor: {r: 0.92, g: 0.88, b: 0.84, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili Jendela Malam
+    sprite: {fileID: 21300000, guid: a3ebf1f48be78f94b80bd3b7f416d8a9, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.627, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Mama Lemari Terbuka
+    sprite: {fileID: 21300000, guid: 8806ce3930735904cb3c6852de06432b, type: 3}
+    placeholderColor: {r: 0.585, g: 0.6007499, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Kotak Terbuka isi Setumpuk Amplop dan Kertas Terlipat
+    sprite: {fileID: 21300000, guid: bb7edc2e08843f144bf1c3b40b5984fc, type: 3}
+    placeholderColor: {r: 0.585, g: 0.7372499, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Kotak Terbuka isi Setumpuk Amplop
+    sprite: {fileID: 21300000, guid: b15a9d672b6c94f40968e8f490537781, type: 3}
+    placeholderColor: {r: 0.64275, g: 0.585, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili membuka amplop
+    sprite: {fileID: 21300000, guid: 6f5139e4af19f8047ab99863427a0727, type: 3}
+    placeholderColor: {r: 0.9, g: 0.6795, b: 0.585, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili memeluk tumpukan amplop
+    sprite: {fileID: 21300000, guid: b15a9d672b6c94f40968e8f490537781, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.7057499, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili mengumpulkan amplop
+    sprite: {fileID: 21300000, guid: b15a9d672b6c94f40968e8f490537781, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.69000006, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Cermin Retak Lili 2
+    sprite: {fileID: 21300000, guid: 5ef95e05dd5358b489f9b5807cfc47af, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.6584999, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Cermin Retak Pantulan Lili Manusia
+    sprite: {fileID: 21300000, guid: 025d0ab7da3142045aa1bfa185cbf042, type: 3}
+    placeholderColor: {r: 0.62175006, g: 0.585, b: 0.9, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili Dunia Nyata Cerminnya Retak
+    sprite: {fileID: 21300000, guid: 025d0ab7da3142045aa1bfa185cbf042, type: 3}
+    placeholderColor: {r: 0.88949996, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili Manusia
+    sprite: {fileID: 21300000, guid: 602974a4648c87043a4b5ea5c9d89e16, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.82124996, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili Dunia Nyata Jendela Pagi
+    sprite: {fileID: 21300000, guid: 602974a4648c87043a4b5ea5c9d89e16, type: 3}
+    placeholderColor: {r: 0.70575005, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Pattern Kelopak Lily
+    sprite: {fileID: 0}
+    placeholderColor: {r: 0.62, g: 0.62, b: 0.64, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Lili Dunia Nyata Cermin Normal
+    sprite: {fileID: 21300000, guid: 602974a4648c87043a4b5ea5c9d89e16, type: 3}
+    placeholderColor: {r: 0.585, g: 0.71099997, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Tampilan Cermin Dunia Nyata Lili Nangis Nutup Mata
+    sprite: {fileID: 21300000, guid: 602974a4648c87043a4b5ea5c9d89e16, type: 3}
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.70049995, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Kamar Mama Dunia Nyata
+    sprite: {fileID: 21300000, guid: 775e38031a0f9014eb149d2bb41d7c49, type: 3}
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.84224993, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Langit Cerah di Tanah Lapang
+    sprite: {fileID: 21300000, guid: 47a50ca0924e04e4085f43a50a1cf06e, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.7372501, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 1
+  - name: Taman dengan bangku taman
+    sprite: {fileID: 21300000, guid: ad3eb12d71436cd458c43ee32ff43592, type: 3}
+    placeholderColor: {r: 0.8159999, g: 0.585, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Viona dan Lili duduk di bangku taman
+    sprite: {fileID: 21300000, guid: ad3eb12d71436cd458c43ee32ff43592, type: 3}
+    placeholderColor: {r: 0.9, g: 0.8685, b: 0.585, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 1
+  - name: Langit Biru Cerah
+    sprite: {fileID: 21300000, guid: 548e37f4a6ff5f241a8621988e958467, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.74775004, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Ruang Tunggu Konseling
+    sprite: {fileID: 21300000, guid: 387d5a70dd237f541b98f32fbaf317c4, type: 3}
+    placeholderColor: {r: 0.585, g: 0.732, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Papan Sticky Notes
+    sprite: {fileID: 21300000, guid: 0d33893c5a885b6458fcb18056b21184, type: 3}
+    placeholderColor: {r: 0.585, g: 0.62175006, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili Menempelkan Sticky Notes
+    sprite: {fileID: 21300000, guid: a5951917ef20fd44bb7b908178ebdc23, type: 3}
+    placeholderColor: {r: 0.9, g: 0.7425, b: 0.585, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 1
+  - name: CG Lili dan Viona meninggalkan papan sticky notes
+    sprite: {fileID: 21300000, guid: 9734889dc38f4764f83bb82b61d4795b, type: 3}
+    placeholderColor: {r: 0.9, g: 0.70575, b: 0.585, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 1
+  - name: CG Sticky Notes yang di tempel Lili
+    sprite: {fileID: 21300000, guid: da535fb0a0904cc4fa466e7746e40a02, type: 3}
+    placeholderColor: {r: 0.9, g: 0.66899997, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili dan Viona meninggalkan ruang tunggu
+    sprite: {fileID: 21300000, guid: ad3eb12d71436cd458c43ee32ff43592, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.732, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Ruang Makan Dunia Nyata
+    sprite: {fileID: 21300000, guid: d9a96897a0dd5dd4bb65fe2d35c8d374, type: 3}
+    placeholderColor: {r: 0.585, g: 0.7215, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Taman Bunga Siang Hari
+    sprite: {fileID: 21300000, guid: 47a50ca0924e04e4085f43a50a1cf06e, type: 3}
+    placeholderColor: {r: 0.61125, g: 0.9, b: 0.585, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Taman Bunga Siang Hari 2
+    sprite: {fileID: 21300000, guid: bf91dacbcfd4d314baa5c9031fcf097d, type: 3}
+    placeholderColor: {r: 0.60075, g: 0.585, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Lili Jongkok Memungut Kelopak Bunga
+    sprite: {fileID: 21300000, guid: bf91dacbcfd4d314baa5c9031fcf097d, type: 3}
+    placeholderColor: {r: 0.85800004, g: 0.585, b: 0.9, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: CG Wajah Lili menutup mata
+    sprite: {fileID: 21300000, guid: bdc4ef7707b7e694ba38c67cebeec068, type: 3}
+    placeholderColor: {r: 0.86324996, g: 0.9, b: 0.585, a: 1}
+    pan: 1
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Taman Bunga Sore Hari
+    sprite: {fileID: 21300000, guid: c5803d055420fd740a810428f1b1eb29, type: 3}
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.8264999, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Lily Flowers
+    sprite: {fileID: 21300000, guid: 115007346bd881345ad5e78b160fc141, type: 3}
+    placeholderColor: {r: 0.585, g: 0.77924997, b: 0.9, a: 1}
+    pan: 2
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 1
+  - name: Taman Bunga Flashback
+    sprite: {fileID: 21300000, guid: bdc4ef7707b7e694ba38c67cebeec068, type: 3}
+    placeholderColor: {r: 0.585, g: 0.77924997, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Jalanan Woods Day
+    sprite: {fileID: 21300000, guid: d08d64678c4e62146b4865a04fab2b73, type: 3}
+    placeholderColor: {r: 0.585, g: 0.77924997, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Keranjang Nutup di Jalan
+    sprite: {fileID: 21300000, guid: e5d78faa6bf5cd04f98bad6891086730, type: 3}
+    placeholderColor: {r: 0.585, g: 0.77924997, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  - name: Keranjang Nutup Pasar
+    sprite: {fileID: 21300000, guid: f05f989ccfbf690468acaba1d0ea8a24, type: 3}
+    placeholderColor: {r: 0.585, g: 0.77924997, b: 0.9, a: 1}
+    pan: 0
+    panSeconds: 20
+    panZoom: 1.15
+    panLoop: 0
+  characters:
+  - name: LILI
+    isMainCharacter: 1
+    placeholderColor: {r: 0.36, g: 0.58, b: 0.36, a: 1}
+    expressions:
+    - expression: default
+      sprite: {fileID: 21300000, guid: 23d144d1d59cabf4188b8304e94c24cd, type: 3}
+    - expression: winced
+      sprite: {fileID: 21300000, guid: d31f1471cb2cc564b817482faf08f1c2, type: 3}
+    - expression: annoyed
+      sprite: {fileID: 21300000, guid: 57f791adb40d30d44b8f6c975a687249, type: 3}
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: 8f80e60d897276745bdd8362198b84b4, type: 3}
+    - expression: scoff
+      sprite: {fileID: 21300000, guid: 57f791adb40d30d44b8f6c975a687249, type: 3}
+    - expression: winced_open_mouth
+      sprite: {fileID: 21300000, guid: e65003c25410e014cb8d567c403ed89c, type: 3}
+    - expression: mad_open_mouth
+      sprite: {fileID: 21300000, guid: 57f791adb40d30d44b8f6c975a687249, type: 3}
+    - expression: mad
+      sprite: {fileID: 21300000, guid: e65003c25410e014cb8d567c403ed89c, type: 3}
+    - expression: confused
+      sprite: {fileID: 21300000, guid: d31f1471cb2cc564b817482faf08f1c2, type: 3}
+    - expression: confused_open_mouth
+      sprite: {fileID: 21300000, guid: e65003c25410e014cb8d567c403ed89c, type: 3}
+  - name: VIONA
+    isMainCharacter: 0
+    placeholderColor: {r: 0.93, g: 0.62, b: 0.78, a: 1}
+    expressions:
+    - expression: open_mouth
+      sprite: {fileID: 21300000, guid: a866ec75a7bc2664e94b2662488d1310, type: 3}
+    - expression: worried
+      sprite: {fileID: 21300000, guid: cd8521636470bf547809b8c51a1a1353, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: 4d8d631ddf04fa44fad1456a7f7d5b24, type: 3}
+    - expression: smile
+      sprite: {fileID: 21300000, guid: 303e4e617c1041a4f932ac07cd1efa75, type: 3}
+    - expression: smile_wide
+      sprite: {fileID: 21300000, guid: 303e4e617c1041a4f932ac07cd1efa75, type: 3}
+    - expression: pout
+      sprite: {fileID: 21300000, guid: af55834187aebe84f868aa1b25b2fdc9, type: 3}
+    - expression: duh_gimana_ya
+      sprite: {fileID: 21300000, guid: ecbbf4279e59f78468724ad5c1212403, type: 3}
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: 4d8d631ddf04fa44fad1456a7f7d5b24, type: 3}
+    - expression: worried_open_mouth
+      sprite: {fileID: 21300000, guid: ecbbf4279e59f78468724ad5c1212403, type: 3}
+    - expression: smile_open_mouth
+      sprite: {fileID: 21300000, guid: a866ec75a7bc2664e94b2662488d1310, type: 3}
+  - name: MAMA
+    isMainCharacter: 0
+    placeholderColor: {r: 0.585, g: 0.9, b: 0.63224995, a: 1}
+    expressions:
+    - expression: smile
+      sprite: {fileID: 21300000, guid: e97a8f5bf3a018b42959695a7f944983, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: 6ad2e05c47608604ab7c33916c5e93b5, type: 3}
+    - expression: worried
+      sprite: {fileID: 21300000, guid: e97a8f5bf3a018b42959695a7f944983, type: 3}
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: 6ad2e05c47608604ab7c33916c5e93b5, type: 3}
+  - name: WILL
+    isMainCharacter: 0
+    placeholderColor: {r: 0.86324996, g: 0.9, b: 0.585, a: 1}
+    expressions:
+    - expression: smile_open_mouth
+      sprite: {fileID: 21300000, guid: e7cabc10ce3ba874eada3e0cf80fae0a, type: 3}
+    - expression: smile
+      sprite: {fileID: 21300000, guid: 749314bf85fb6e947b6685f01dc340e9, type: 3}
+    - expression: worried
+      sprite: {fileID: 21300000, guid: ab66a4d77b110dd448483bdc7c0350ec, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: e7cabc10ce3ba874eada3e0cf80fae0a, type: 3}
+  - name: LILI_Human
+    isMainCharacter: 1
+    placeholderColor: {r: 0.55, g: 0.7, b: 0.9, a: 1}
+    expressions:
+    - expression: winced_open_mouth
+      sprite: {fileID: 21300000, guid: de3b7771c7b47734d984807f63131cce, type: 3}
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: c56a46957b0b9b0468bb350d8ba96750, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: 2fabbfe7a7318454e801384af6a9f6e9, type: 3}
+    - expression: winced
+      sprite: {fileID: 21300000, guid: e1d8faae10eaec747902a8ca653c6130, type: 3}
+  - name: MAMA_Human
+    isMainCharacter: 0
+    placeholderColor: {r: 0.9, g: 0.75, b: 0.6, a: 1}
+    expressions:
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: 23c36d45a264a554fabd5f1db62e166f, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: 23c36d45a264a554fabd5f1db62e166f, type: 3}
+    - expression: smile
+      sprite: {fileID: 21300000, guid: 23c36d45a264a554fabd5f1db62e166f, type: 3}
+  - name: WILL_Human
+    isMainCharacter: 0
+    placeholderColor: {r: 0.7, g: 0.9, b: 0.75, a: 1}
+    expressions:
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: 190e85ce50e3208449c2a73d5ad6b40a, type: 3}
+  - name: VIONA_Human
+    isMainCharacter: 0
+    placeholderColor: {r: 0.93, g: 0.62, b: 0.78, a: 1}
+    expressions:
+    - expression: smile_open_mouth
+      sprite: {fileID: 21300000, guid: c0fd011960a966d4db990bc5cdeded0f, type: 3}
+    - expression: RAE_open_mouth
+      sprite: {fileID: 21300000, guid: bbeb365154bcd6143acfff08596e4c81, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: de9d280f6fce7cc4c83da4d840c209b1, type: 3}
+  - name: PAPA
+    isMainCharacter: 0
+    placeholderColor: {r: 0.65, g: 0.65, b: 0.8, a: 1}
+    expressions:
+    - expression: default_open_mouth
+      sprite: {fileID: 21300000, guid: 2d47fab8c72e23f45a3cafc5f0fb4713, type: 3}
+    - expression: smile
+      sprite: {fileID: 21300000, guid: 499b20b559d75fb4481a21e8e49ce444, type: 3}
+    - expression: smile_open_mouth
+      sprite: {fileID: 21300000, guid: 2d47fab8c72e23f45a3cafc5f0fb4713, type: 3}
+    - expression: default
+      sprite: {fileID: 21300000, guid: 499b20b559d75fb4481a21e8e49ce444, type: 3}
+    - expression: burem
+      sprite: {fileID: 21300000, guid: 5b7614a7d89ceac46af312346e5cc505, type: 3}
+    - expression: burem2
+      sprite: {fileID: 21300000, guid: 90826b0e81e87804c9e82323fa589bff, type: 3}
+    - expression: burem3
+      sprite: {fileID: 21300000, guid: b61ff2e65a37bdb498ed4548411a2728, type: 3}
+  items:
+  - name: Gigi
+    icon: {fileID: 21300000, guid: 0141b42fd5486ad41b78cf47db43b8fd, type: 3}
+    popupSprite: {fileID: 21300000, guid: 0141b42fd5486ad41b78cf47db43b8fd, type: 3}
+    description: Aneh...Siapa yang tiba-tiba meletakkan gigi ke dalam keranjang?
+    placeholderColor: {r: 0.67, g: 0.56, b: 0.85, a: 1}
+    gallerySlot: 1
+    galleryVariant: 
+  - name: Gelang Kristal
+    icon: {fileID: 21300000, guid: 726e55376ac10fb458755861cec72877, type: 3}
+    popupSprite: {fileID: 21300000, guid: 726e55376ac10fb458755861cec72877, type: 3}
+    description: 'Warnanya terasa begitu akrab. '
+    placeholderColor: {r: 0.62, g: 0.45, b: 0.82, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Sisir Kayu
+    icon: {fileID: 21300000, guid: 1d8e2b82532331842b09fa0f0a36b13c, type: 3}
+    popupSprite: {fileID: 21300000, guid: 1d8e2b82532331842b09fa0f0a36b13c, type: 3}
+    description: Terasa hangat, seolah baru saja dipegang. Bukan milik Mama.
+    placeholderColor: {r: 0.65, g: 0.45, b: 0.25, a: 1}
+    gallerySlot: 3
+    galleryVariant: 
+  - name: Mainan Sayap Kayu
+    icon: {fileID: 21300000, guid: d05b448ac6794a04d84a33989e2a6603, type: 3}
+    popupSprite: {fileID: 21300000, guid: d05b448ac6794a04d84a33989e2a6603, type: 3}
+    description: 
+    placeholderColor: {r: 0.9, g: 0.62175, b: 0.585, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Baju Terlipat
+    icon: {fileID: 21300000, guid: b8c4f65dc048b5a4d8764bfef1967e37, type: 3}
+    popupSprite: {fileID: 21300000, guid: b8c4f65dc048b5a4d8764bfef1967e37, type: 3}
+    description: 
+    placeholderColor: {r: 0.6375, g: 0.9, b: 0.585, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Foto Keluarga
+    icon: {fileID: 21300000, guid: 65f484431fd3c354c9e56e8bcc0fe4e0, type: 3}
+    popupSprite: {fileID: 21300000, guid: 65f484431fd3c354c9e56e8bcc0fe4e0, type: 3}
+    description: 
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.66375, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Foto Keluarga Tersobek
+    icon: {fileID: 21300000, guid: 65f484431fd3c354c9e56e8bcc0fe4e0, type: 3}
+    popupSprite: {fileID: 21300000, guid: 65f484431fd3c354c9e56e8bcc0fe4e0, type: 3}
+    description: Foto keluarga yang disobek-sobek lalu disatukan kembali. Ada Mama,
+      Will yang masih bayi, Lili kecil, dan seseorang yang wajahnya sengaja dirobek.
+    placeholderColor: {r: 0.82, g: 0.78, b: 0.7, a: 1}
+    gallerySlot: 5
+    galleryVariant: 
+  - name: Sisir dan Foto
+    icon: {fileID: 21300000, guid: 1cb8c89be2cc32a40af56d4214115183, type: 3}
+    popupSprite: {fileID: 21300000, guid: 1cb8c89be2cc32a40af56d4214115183, type: 3}
+    description: 
+    placeholderColor: {r: 0.9, g: 0.6585, b: 0.585, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Locked Box
+    icon: {fileID: 21300000, guid: 24fe148819adf8f4c9d36482a21d436c, type: 3}
+    popupSprite: {fileID: 21300000, guid: 24fe148819adf8f4c9d36482a21d436c, type: 3}
+    description: 
+    placeholderColor: {r: 0.8685, g: 0.585, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Kumpulan Notes
+    icon: {fileID: 21300000, guid: ffd5096590017e44a949fc92248012b1, type: 3}
+    popupSprite: {fileID: 21300000, guid: ffd5096590017e44a949fc92248012b1, type: 3}
+    description: 
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.61125004, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Kertas Terlipat
+    icon: {fileID: 21300000, guid: 7f8978267da89a84a9037538325fb301, type: 3}
+    popupSprite: {fileID: 21300000, guid: 7f8978267da89a84a9037538325fb301, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.7425, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Death Certificate
+    icon: {fileID: 21300000, guid: e88b71e52b1fb8f4d93eb5ae62355333, type: 3}
+    popupSprite: {fileID: 21300000, guid: e88b71e52b1fb8f4d93eb5ae62355333, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.7845, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Akta Kematian
+    icon: {fileID: 21300000, guid: e88b71e52b1fb8f4d93eb5ae62355333, type: 3}
+    popupSprite: {fileID: 21300000, guid: e88b71e52b1fb8f4d93eb5ae62355333, type: 3}
+    description: A-apa? Siapa? Sayap yang biasa menopang hidupku?
+    placeholderColor: {r: 0.9, g: 0.585, b: 0.711, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Secret Object
+    icon: {fileID: 21300000, guid: 445b9030de6a3374d8bf45f74d142a5b, type: 3}
+    popupSprite: {fileID: 21300000, guid: 445b9030de6a3374d8bf45f74d142a5b, type: 3}
+    description: Kamu berhasil menemukan ini, kamu akan melihat sosoknya.
+    placeholderColor: {r: 0.9, g: 0.7425, b: 0.585, a: 1}
+    gallerySlot: 7
+    galleryVariant: secret
+  - name: Kelopak Lily
+    icon: {fileID: 21300000, guid: 83003fe260e950b4cb3b596e05f4c17b, type: 3}
+    popupSprite: {fileID: 21300000, guid: 83003fe260e950b4cb3b596e05f4c17b, type: 3}
+    description: 
+    placeholderColor: {r: 0.7635, g: 0.9, b: 0.585, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: Lily Putih
+    icon: {fileID: 21300000, guid: 45f4c101b58cc994fb8f04965733111a, type: 3}
+    popupSprite: {fileID: 21300000, guid: 45f4c101b58cc994fb8f04965733111a, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.80025, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: LogoFTI
+    icon: {fileID: 21300000, guid: b7ed55592c603d244b0b7bb9528b7957, type: 3}
+    popupSprite: {fileID: 21300000, guid: b7ed55592c603d244b0b7bb9528b7957, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.80025, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: LogoGD
+    icon: {fileID: 21300000, guid: e7d200739afd23b44a02aea93e4569c6, type: 3}
+    popupSprite: {fileID: 21300000, guid: e7d200739afd23b44a02aea93e4569c6, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.80025, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: LogoFSRD
+    icon: {fileID: 21300000, guid: c8250c66261d5a74893c6e67ed774e1a, type: 3}
+    popupSprite: {fileID: 21300000, guid: c8250c66261d5a74893c6e67ed774e1a, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.80025, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: LogoDKV
+    icon: {fileID: 21300000, guid: 0fe727e4269de7c458f4d281eb666c2e, type: 3}
+    popupSprite: {fileID: 21300000, guid: 0fe727e4269de7c458f4d281eb666c2e, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.80025, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  - name: LogoTGIB
+    icon: {fileID: 21300000, guid: 7a7dec8f1926e3e478b53e12dbb9eecc, type: 3}
+    popupSprite: {fileID: 21300000, guid: 7a7dec8f1926e3e478b53e12dbb9eecc, type: 3}
+    description: 
+    placeholderColor: {r: 0.585, g: 0.80025, b: 0.9, a: 1}
+    gallerySlot: 0
+    galleryVariant: 
+  gallery:
+  - title: Gambar 1
+    image: {fileID: 21300000, guid: e7a9c513aefe4e943851429c4011d28d, type: 3}
+    variants: []
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 2
+    image: {fileID: 21300000, guid: 4257bdbee121e5642bed9583f911abe2, type: 3}
+    variants: []
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 3
+    image: {fileID: 21300000, guid: 94be9809fca89204c9f7c55115053f10, type: 3}
+    variants: []
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 4
+    image: {fileID: 0}
+    variants:
+    - id: reject
+      image: {fileID: 21300000, guid: 40df132e56416bb468611b3af87e7fb3, type: 3}
+    - id: accept
+      image: {fileID: 21300000, guid: 9a01a69133292704e872534dee643e2d, type: 3}
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 5
+    image: {fileID: 21300000, guid: 17016c460056f044eb3c418ace2cb79c, type: 3}
+    variants: []
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 6
+    image: {fileID: 0}
+    variants:
+    - id: accept
+      image: {fileID: 21300000, guid: effc3dbebae3c1644be659a4080f7dc9, type: 3}
+    - id: reject
+      image: {fileID: 21300000, guid: 06259eced744b8d4190e687ca3425a92, type: 3}
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 7
+    image: {fileID: 0}
+    variants:
+    - id: secret
+      image: {fileID: 21300000, guid: 8754d64ea117e814a8487394bc72a57d, type: 3}
+    - id: nosecret
+      image: {fileID: 21300000, guid: 8509e3ab4d0e8004499eb2d9f9cac915, type: 3}
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  - title: Gambar 8
+    image: {fileID: 0}
+    variants:
+    - id: good
+      image: {fileID: 21300000, guid: 56f02459629e9624faca5b104c8e6229, type: 3}
+    - id: bad
+      image: {fileID: 21300000, guid: a3e9f5ad259fd8340a708159d010454b, type: 3}
+    - id: secret
+      image: {fileID: 21300000, guid: 9190d16548286f349aae285b6a12dca3, type: 3}
+    placeholderColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  audio:
+  - name: bgm_menu
+    clip: {fileID: 8300000, guid: 5f33b4b36adba13468ad656655a841c6, type: 3}
+    volume: 1
+  - name: sfx_click
+    clip: {fileID: 8300000, guid: 84e30610b0fe48442881f653f6fdc3dc, type: 3}
+    volume: 1
+  - name: sfx_item
+    clip: {fileID: 8300000, guid: 7c203a0a8bbf8794c9f373d67e4fd3a8, type: 3}
+    volume: 1
+  - name: sfx_found
+    clip: {fileID: 8300000, guid: 84e30610b0fe48442881f653f6fdc3dc, type: 3}
+    volume: 1
+  - name: sfx_hint
+    clip: {fileID: 8300000, guid: 76d468af5313fb449b267a10bfae539c, type: 3}
+    volume: 1
+  - name: sfx_complete
+    clip: {fileID: 8300000, guid: d179c4dec2836ae4d90ac4539290f1f5, type: 3}
+    volume: 1
+  - name: stepping
+    clip: {fileID: 8300000, guid: 556910d778057ac4ba3522c03fca56b4, type: 3}
+    volume: 1
+  - name: sfx_wrong
+    clip: {fileID: 8300000, guid: dc8324e00894d4d40950e51309dacdaa, type: 3}
+    volume: 1
+  - name: sfx_unlock
+    clip: {fileID: 8300000, guid: 299fac3e27cb29d438acdb74a1e1a670, type: 3}
+    volume: 1
+  - name: small_footsteps
+    clip: {fileID: 8300000, guid: 889466ff09c6f4648b31be458ed0b207, type: 3}
+    volume: 1
+  - name: sfx_pc_tap
+    clip: {fileID: 8300000, guid: 84e30610b0fe48442881f653f6fdc3dc, type: 3}
+    volume: 1
+  - name: bgm_prolog
+    clip: {fileID: 8300000, guid: 08214a7ee1f24ee4d8a92764594b5235, type: 3}
+    volume: 1
+  - name: bgm_chapter1
+    clip: {fileID: 8300000, guid: a784854bbd4abb24eac5cd782f821e8f, type: 3}
+    volume: 1
+  - name: bgm_chapter2
+    clip: {fileID: 8300000, guid: 08214a7ee1f24ee4d8a92764594b5235, type: 3}
+    volume: 1
+  - name: sfx_puzzle_snap
+    clip: {fileID: 8300000, guid: 9c2b5c8e0b38dd34bb2c46461372efe6, type: 3}
+    volume: 1
+  - name: bgm_chapter3
+    clip: {fileID: 8300000, guid: 5bd4a0edb20e9884aab55600b3f34068, type: 3}
+    volume: 1
+  - name: footstep_two_then_stop
+    clip: {fileID: 8300000, guid: 889466ff09c6f4648b31be458ed0b207, type: 3}
+    volume: 1
+  - name: footstep_upstairs
+    clip: {fileID: 8300000, guid: 52acdf0c842d1954ca1591eb4dada6cc, type: 3}
+    volume: 1
+  - name: sfx_keypad
+    clip: {fileID: 8300000, guid: f9dbe01597a33c7439d27155e200c9f5, type: 3}
+    volume: 1
+  - name: sfx_secret
+    clip: {fileID: 8300000, guid: ea4ec435102c4694cbcfd5cff3c5b509, type: 3}
+    volume: 1
+  - name: bgm_game
+    clip: {fileID: 0}
+    volume: 1
+  - name: sfx_crack
+    clip: {fileID: 8300000, guid: da218bd091ae6e04c907e793dc2ef60d, type: 3}
+    volume: 1
+  - name: bgm_chapter4
+    clip: {fileID: 8300000, guid: 08214a7ee1f24ee4d8a92764594b5235, type: 3}
+    volume: 1
+  - name: sfx_petal_ok
+    clip: {fileID: 8300000, guid: 4256ae69e1738254face10aff5e159d5, type: 3}
+    volume: 1
+  - name: bgm_good
+    clip: {fileID: 8300000, guid: abb2c13e7cc2bd44ba23e51e9fa027ab, type: 3}
+    volume: 1
+  - name: bgm_bad
+    clip: {fileID: 8300000, guid: 31047ffaee471eb4abf816060a6e818e, type: 3}
+    volume: 1
+  - name: bgm_secret
+    clip: {fileID: 8300000, guid: 1f71370300b175a42aac121295288ebd, type: 3}
+    volume: 1
+  - name: bgm_credits
+    clip: {fileID: 8300000, guid: 2351bd56409332b45a1ab2e5a8473f72, type: 3}
+    volume: 1
+  galleryRules:
+  - chapterId: Chapter1
+    slot: 2
+    variantMode: 0
+    fixedVariant: 
+    keepExistingVariant: 0
+  - chapterId: Chapter2
+    slot: 4
+    variantMode: 2
+    fixedVariant: 
+    keepExistingVariant: 0
+  - chapterId: Chapter4
+    slot: 6
+    variantMode: 2
+    fixedVariant: 
+    keepExistingVariant: 0
+  - chapterId: Chapter4
+    slot: 7
+    variantMode: 1
+    fixedVariant: nosecret
+    keepExistingVariant: 1
+  - chapterId: Epilog
+    slot: 8
+    variantMode: 3
+    fixedVariant: 
+    keepExistingVariant: 0

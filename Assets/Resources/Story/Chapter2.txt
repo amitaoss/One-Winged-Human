@@ -1,0 +1,146 @@
+# =====================================================================
+#  CHAPTER 2  -  One Winged Human
+#  Diterjemahkan dari "Naskah Gameplay Detail (Chapter 2)".
+#  Memakai perintah yang sudah ada (tidak ada perintah baru di chapter ini).
+# =====================================================================
+
+BGM: bgm_chapter2
+
+# ---------------------------------------------------------------- Pulang ke rumah
+BG: Jalanan di Malam Hari
+LILI: Jalan setapak menuju rumah pohon selalu terasa lebih panjang saat langit sudah gelap. Mungkin hanya perasaanku saja.
+LILI: Aku berhenti sejenak di depan rumah, mendengarkan derit ranting yang sudah familiar di telingaku dan mencium aroma asap kayu dari cerobong.
+LILI: Sepertinya mereka sudah mulai menyiapkan makan malam tanpaku. Semoga aku belum terlambat.
+
+BG: Depan Rumah Lili
+SHOW: LILI default
+LILI: Dengan langkah lesu, aku menuju teras sambil menghela napas. Aku bahkan tak berpamitan dengan benar kepada Viona.
+LILI: Aku tak ingat apa yang kukatakan. Yang kuingat hanya aku pergi, dan dia membiarkanku.
+
+BG: Dalam Rumah Lili Malam
+SHOW: LILI default open mouth
+LILI: “Aku pulang..!!”
+SHOW: MAMA smile
+MAMA: “Ini dia anak gadisku. Kamu mendapatkan semua yang diperlukan?”
+SHOW: LILI default
+LILI: Aku mengangguk pelan, lalu meletakkan keranjang di sampingku. Akhirnya, aku terbebas dari beban yang kubawa sejak siang.
+SHOW: LILI winced
+LILI: Aneh, rasa sakitnya nggak langsung hilang. Rasanya hanya berpindah, dari bahuku ke balik tulang rusukku.
+SHOW: LILI default
+LILI: Aku menatapnya sedikit lebih lama. Dia belum berbalik. Kalau dipikir-pikir, sudah lama dia nggak berbalik.
+LILI: Bukan benar-benar, bukan sepenuhnya.
+LILI: Seolah-olah berbalik berarti harus menghadapi sesuatu yang belum siap dia hadapi.
+SHOW: WILL smile open mouth
+SFX: small_footsteps
+WILL: “Kakaakkk!!!”
+SHOW: WILL smile
+WILL: “Kak, apakah kamu membawa permen?”
+LILI: Seorang peri kecil berlari menabrak pinggangku sebelum aku sempat meletakkan tas. Aku terkekeh, baru menyadari bahwa itu adalah tawa pertamaku hari ini.
+
+# ---------------------------------------------------------------- Gelang untuk Mama
+BG: Dalam Rumah Lili Malam
+LILI: Aku menyisihkan gelang itu untuk kubawa ke kamar Mama.
+POPUP: Gelang Kristal
+LILI: Rencananya, aku akan meletakkannya di meja rias sebelum Mama menyadari gelang itu hilang dari tasku.
+LILI: Setelah kulihat lebih jelas, warnanya mengingatkanku pada sisir resin milik Mama. Mirip, tapi nggak sama persis.
+POPUP: hide
+LILI: Lebih baik aku segera meletakkannya.
+
+# ---------------------------------------------------------------- Hidden-Object: Meja Rias Mama
+HIDDEN: Chapter2_MejaRiasMama
+
+# ---------------------------------------------------------------- Sisir Kayu
+BG: Meja Rias Mama
+POPUP: Sisir Kayu
+LILI: Sebuah sisir kayu tua yang sederhana, kecuali ukiran sayap pada gagangnya. Ini bukan milik Mama. Aku tahu karena ukurannya sedikit lebih kecil dari sisirnya.
+LILI: Entah kenapa, ada sesuatu dari sisir itu yang membuat jariku terhenti sebelum sempat mengambilnya. Namun, pada akhirnya, aku tetap meraihnya.
+SHOW: LILI default
+LILI: Kayu ini terasa lebih hangat dari seharusnya, seolah baru saja dipegang. Padahal, aku tahu itu nggak mungkin.
+LILI: Semua barang di ruangan ini sudah lama nggak disentuh, lebih lama dari yang ingin kuakui.
+LILI: Tanpa sadar, ibu jariku menyusuri ukiran sayap pada gagangnya.
+POPUP: hide
+ITEM: Sisir Kayu
+SHOW: LILI winced
+LILI: Bau menyengat itu muncul lagi, kali ini samar, seolah berasal dari dalam sisir itu atau bahkan dari bawah tubuhku.
+LILI{blur}: Sebelum sempat memahami apa yang terjadi, rasa sakit tajam kembali menusuk tengkorakku, lebih hebat dari sebelumnya. Kali ini, aku bahkan nggak sempat bersiap.
+
+BG: CG Tangan besar dan tangan kecil dan sisir
+LILI{blur}: Gambar-gambar itu muncul semakin cepat, kini lebih jelas. Sepasang tangan yang lebih besar membimbing tangan kecil menyisir rambut dengan sabar dan hati-hati, diselingi tawa atas sesuatu yang nggak bisa kudengar.
+LILI: Sebuah suara rendah dan hangat bersenandung, melantunkan melodi yang nggak kukenal, tetapi entah bagaimana terasa familiar.
+
+BG: CG Sepasang sayap besar memeluk sosok kecil
+LILI: Sepasang sayap terlipat lembut di atas sosok kecil yang gemetar. Mungkin aku, mungkin Will, atau mungkin kami berdua sekaligus.
+LILI: Sebelum sempat berpikir, sepasang tangan membelai wajahku dan mengangkat daguku.
+
+BG: Kamar Mama
+LILI: Aku baru membuka mata perlahan, lalu melihatnya.
+SHOW: MAMA default
+LILI: Hal pertama yang kusadari adalah sayapnya yang keriput dan terkulai lemah di punggung.
+LILI: Sayap itu nggak terlipat rapi seperti biasanya, hanya… menggantung lemas. Mungkin karena lelah, atau karena usianya.
+LILI: Kepalaku masih terasa sakit, tapi aku tetap menepis tangannya.
+SHOW: LILI default open mouth
+LILI: “Aku baik baik saja, aku cuma….tersandung.”
+SHOW: MAMA worried
+MAMA: “Kamu akhir-akhir ini sering pusing. Yakin bukan karena kurang gula? Tolong jaga kesehatanmu baik-baik, ya…”
+LILI: Aku nggak jawab. Aku nggak sanggup.
+LILI: Dia benar, dan ada bagian dari diriku—bagian yang seharusnya menopang keluarga ini, bukan malah hancur di dalamnya—yang menolak mengakuinya. Entah kenapa, rasa kesal kembali menumpuk di dadaku.
+SHOW: WILL worried
+WILL: “Ma, kakak sakit?”
+SHOW: LILI default open mouth
+LILI: “Nggak, cuma lelah.”
+SHOW: LILI default
+LILI: Kata-kata itu terus terngiang di kepalaku. Aku segera bangkit sebelum ada yang sempat bertanya lagi, menepuk debu dari lututku.
+LILI: Aku selipkan sisir tadi ke saku sebelum Mama sempat melihatnya dengan jelas.
+LILI: Aku nggak tahu kenapa melakukannya. Aku hanya mengikuti dorongan sesaat.
+
+# ---------------------------------------------------------------- Makan malam
+BG: Ruang Makan
+LILI: Makan malam berlangsung sunyi, seperti biasanya belakangan ini. Hanya bunyi sendok yang beradu dengan mangkuk terdengar di antara kami.
+LILI: Will bercerita tentang kejadian di rumah tetangga—ayam yang hilang, pagar yang rusak, dan hal-hal sepele lainnya. Aku bersyukur dia terus berbicara.
+
+BG: CG Meja Makan Dengan Mangkuk Extra
+LILI: Aku melirik meja saat meletakkan mangkuk terakhir. Ada empat tempat duduk. Selalu ada empat.
+LILI: Aku nggak ingat kapan mulai menyiapkan empat tempat duduk.
+LILI: Tanganku melakukannya begitu saja, sudah menjadi kebiasaan, sama seperti Mama dan Will yang entah sejak kapan juga melakukannya.
+CHOICE: Pindahkan satu mangkuk lebih itu => CH2_A #reject | Biarkan saja disitu => CH2_B #accept
+
+# ---- Pilihan A (menolak)
+LABEL: CH2_A
+BG: CG Meja Makan Berkurang Satu Mangkuk
+LILI: Sebelum Mama atau Will sempat menengadah, aku mengambil mangkuk keempat dan menyingkirkannya dari meja, seolah nggak terjadi apa-apa.
+LILI: Seolah tanganku sama sekali tak gemetar saat melakukannya.
+SHOW: MAMA default open mouth
+MAMA: “Kamu tidak perlu melakukan itu, Lili…”
+SHOW: LILI default open mouth
+LILI: “Melakukan apa?”
+SHOW: MAMA default
+MAMA: “Lupakan. Makanlah sebelum makananmu jadi dingin.”
+GOTO: CH2_LANJUT
+
+# ---- Pilihan B (menerima)
+LABEL: CH2_B
+BG: CG Meja Makan Dengan Mangkuk Extra
+LILI: Aku hanya menatap mangkuk itu sedikit lebih lama sebelum duduk di seberang Will, yang masih asyik bercerita tentang ayam tadi.
+SHOW: MAMA default
+LILI: Mama melirik mangkuk keempat itu sekilas, lalu kembali menunduk dan melanjutkan makan. Nggak ada yang membahasnya.
+HIDE:
+LILI: Kami terus makan dalam diam, sementara mangkuk ekstra itu tergeletak di antara kami, seolah menunggu seseorang yang nggak akan pernah datang.
+
+# ---------------------------------------------------------------- Malam hari
+LABEL: CH2_LANJUT
+BG: Tempat Tidur Lili Jendela Malam
+LILI: Rumah ini gelap, hanya diterangi cahaya bulan yang menyelinap melalui celah-celah kayu.
+SHOW: LILI default
+LILI: Seharusnya aku tidur, dan aku tahu itu.
+LILI: Namun, tanganku justru merogoh saku untuk mengambil sisir. Aku duduk di tepi ranjang, memutar-mutar sisir itu di antara jari-jariku.
+POPUP: Sisir Kayu
+SHOW: LILI default open mouth
+LILI: “Kamu ini milik siapa?”
+SHOW: LILI default
+LILI: Ukiran sayap pada gagangnya memantulkan cahaya bulan. Sesaat, aku bersumpah bisa mencium aroma familiar dari kayu itu.
+LILI: Seolah-olah sisir ini telah lama menunggu di laci, tersembunyi dalam syal berdebu, sampai akhirnya seseorang menemukannya.
+LILI: Aku nggak punya jawaban. Dan kurasa, aku belum menginginkannya.
+LILI: Alih-alih mengembalikannya ke kamar Mama, kuselipkan sisir itu di bawah bantal. Entah kenapa. Aku hanya melakukannya.
+POPUP: hide
+
+END: Chapter2

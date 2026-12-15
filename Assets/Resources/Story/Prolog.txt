@@ -1,0 +1,244 @@
+# =====================================================================
+#  PROLOG  -  One Winged Human
+#  Diterjemahkan dari "Naskah Gameplay Detail (Prolog)".
+#  Baris berawalan # = komentar (diabaikan).
+#  Format lengkap perintah ada di README.md (folder utama project).
+#
+#  Ringkas:
+#    BG: nama                      ganti background / CG (mulai blok baru + autosave)
+#    CENTER: teks                  teks di tengah layar
+#    SHOW: KARAKTER ekspresi       munculkan karakter (LILI di kanan, NPC di kiri)
+#    HIDE:                         karakter keluar
+#    LILI: teks                    dialog (pakai tanda kutip = ucapan, tanpa kutip = narasi miring)
+#    LILI{blur}: teks              dialog dengan background agak blur
+#    CHOICE: teks => LABEL | teks => LABEL
+#    LABEL: nama  /  GOTO: nama
+#    ITEM: nama                    item masuk inventory
+#    HIDDEN: nama_level            mainkan hidden-object
+#    END: Prolog                   akhir chapter
+# =====================================================================
+
+BGM: bgm_prolog
+
+# ---------------------------------------------------------------- Visual Novel (pembuka)
+BG: Layar Hitam
+CENTER: Entah kenapa, setelah berusaha sekuat mungkin buat nggak tenggelam, aku tetap aja akhirnya jatuh
+
+BG: CG Kaki Lili
+LILI: Dan aku tetap saja melukai kakiku sendiri, seperti biasanya. 
+LILI: Padahal, kupikir aku sudah tahu caranya, tapi ternyata belum. Bahuku masih terasa begitu berat, dan kakiku masih perih setiap kali menginjak batu yang kutemukan.
+
+BG: CG Mata Lili
+LILI: Lagipula, nggak ada cara lain untuk bertahan hidup. Hatiku terasa berat, kepalaku berdenyut...
+LILI: ...dan perutku terasa bergejolak karena lapar sampai rasanya ingin muntah.
+LILI: Nggak pernah menyangka hidup akan terasa seberat ini…
+LILI: Haha, mungkin aku memang skill issue.
+LILI: Tapi ketika sayap yang seharusnya membuat segalanya jadi lebih mudah tiba-tiba lepas dari pundakku, sementara sayap yang ‘cacat’ itu pun nggak cukup kuat untuk melakukannya…
+LILI:...lalu apa yang bisa ku lakukan?
+
+BG: Layar Hitam
+CENTER: Nyerah?...Rasanya ingin…
+CENTER: Haruskah aku??? Nggak mungkin sekarang…
+CENTER: Nggak sekali, dan mungkin nggak akan sama sekali…
+
+BG: Kamar Lili
+SHOW: LILI default
+LILI: “Kalau begitu, sebaiknya aku pergi sekarang."
+LILI: "Aku nggak bisa membiarkan Mama dan adikku menunggu makan malam sampai matahari terbenam." 
+LILI: "Sepertinya aku butuh sesuatu untuk membantuku.”
+
+# ---------------------------------------------------------------- Hidden-Object (Kamar Lili)
+HIDDEN: Prolog_KamarLili
+
+# ---------------------------------------------------------------- Visual Novel (berangkat)
+BG: Kamar Lili
+SHOW: LILI default
+LILI: Ah, benar. Pemandangan yang tak asing lagi. Sebaiknya…..aku berangkat sekarang kan???
+LILI{sfx=stepping;silent=2}: ……..
+LILI: “Untuk jaga-jaga, kayaknya aku juga perlu beli obat-obatan. Aku merasa kurang enak badan”
+
+BG: Langit Biru Cerah di Pagi Hari
+LILI: Langit sangat cerah saat aku keluar. Terlalu menyilaukan untuk kulit, tapi setidaknya lebih nyaman karena angin. 
+LILI: Aku bisa mendengar suara jangkrik, tawa, dan kepakan sayap.
+LILI: …Suara kepakan sayap, ya. Pas banget, seperti yang baru saja dibilang…
+
+BG: Jalanan di Pagi Hari
+LILI: Saat melangkah di atas rerumputan, kerikil-kerikil kecil menusuk telapak kakiku. 
+
+BG: Keranjang Nutup di Jalan
+LILI: Keranjang yang kubawa terasa semakin berat, seolah dipenuhi sesuatu yang tak dapat kulihat. 
+LILI: Beratnya terasa hingga ke tulang, sampai aku harus meletakkannya dulu.
+CHOICE: Lihat ke dalam keranjang => A | Nggak usah, aku buru-buru => B
+
+# =====================================================================
+#  PILIHAN A : Lihat ke dalam keranjang
+# =====================================================================
+LABEL: A
+BG: CG Keranjang Terbuka berisi Gigi
+LILI: A-apa? Gigi?
+CHOICE: Ambil gigi itu => A1 | Biarkan saja disitu => A2
+
+# ---------------------------------------------------------------- A1 : ambil gigi sekarang
+LABEL: A1
+BG: CG Keranjang Terbuka Sudah Kosong
+ITEM: Gigi
+LILI: Jadi, aku mengambil gigi itu. Gigi aneh yang jelas bukan milikku, bukan milik Mama, dan bukan pula milik adikku. Permukaannya berdebu dan terasa kasar seperti berpasir. Baunya... benar-benar menyengat.
+LILI: ….Tunggu…
+LILI: Bau yang menyengat?
+LILI{blur}: Rasa sakit yang tajam tiba-tiba menusuk kepalaku, membuatku meringis. Pandanganku mulai kabur saat keranjang itu terlepas dari bahuku.
+LILI{blur}: Ada bayangan-bayangan kabur di benakku, sesuatu yang terasa begitu akrab hingga membuat dadaku berdebar dan sesak. 
+LILI{blur}: Mataku terasa perih, seolah ada tekanan di balik bola mata. Ada sesuatu yang membuat perutku bergolak dengan cara yang terasa familiar. 
+LILI{blur}: Lalu, aroma tajam menusuk hidungku dan terus tercium cukup lama.
+
+BG: Jalanan di Pagi Hari
+LILI: Ya... setelah beberapa saat, aku akhirnya bisa melihat cahaya dan merasakan kehangatan lagi. Aku pun bisa bernapas lega.
+LILI: Suara kepakan sayap peri akhirnya terdengar jelas di telingaku. Aku pun bisa merasakan angin lagi.
+LILI: “Duh…ada apa dengan ku. Apa yang---”
+LILI: Sebelum aku menyadarinya, suara seseorang akhirnya terdengar jelas di telingaku. Suara itu semanis alunan kecapi para peri, dan selembut hembusan angin.
+SHOW: VIONA open mouth
+VIONA: “Lili, kamu ngapain? Kamu baik-baik saja?”
+
+BG: CG Wajah Viona sedang menatap
+LILI: Saat akhirnya membuka mata, aku bisa melihat kekhawatiran di mata Viona. Air mata pun mulai menggenang di mataku.
+LILI: Hampir seketika, aku mengusap air mata itu dengan punggung tangan, lalu perlahan berdiri. 
+LILI: Aku bahkan harus sedikit menundukkan kepala untuk menatap sahabat terbaikku.
+
+BG: Jalanan di Pagi Hari
+SHOW: LILI default open mouth
+LILI: “….Aku baik-baik saja.”
+SHOW: LILI default
+LILI: Meski begitu, aku bisa merasakan dia juga menatapku balik dengan mata indahnya.
+SHOW: VIONA worried open mouth
+VIONA: “Bohong, aku tau kamu nggak baik-baik saja.”
+SHOW: VIONA default
+VIONA: “Kamu bahkan sekarang nggak sadar kalau keranjangmu jatuh. Sini, biar aku bantu.”
+
+BG: CG Keranjang
+LILI: Seperti biasa, Viona tidak perlu menungguku mengiyakan. Dia langsung berlutut, sayapnya berkibar saat membuka keranjang untuk memastikan tidak ada isinya yang keluar. 
+LILI: Setelah itu, dia berdiri lagi dengan senyuman khasnya.
+LILI: Untung saja gigi itu sudah kusimpan di dalam tas daunku... Apa yang akan dia katakan kalau sampai melihatnya?
+
+BG: Jalanan di Pagi Hari
+LILI: Dia kembali berdiri sambil memegang keranjang itu di tangannya.
+SHOW: VIONA smile open mouth 
+VIONA: “Ayo, Lili.”
+VIONA: “Ke pasar, kan? Ah senangnya, aku juga bertujuan ke sana! Kebetulan sekali!”
+SHOW: LILI annoyed
+LILI: “Viona, aku tahu kamu sudah bangun sejak aku keluar rumah.”
+SHOW: LILI default open mouth
+LILI: “Sayapmu berisik.”
+
+BG: Pasar dari Pemandangan Atas
+LILI: Tanpa mendengarkan sepatah kata pun atau menunggu dia menyusul, aku menyeret langkahku pergi. 
+LILI: Denyutan di balik mataku kembali mengingatkanku pada bayangan-bayangan samar yang baru saja kulihat.
+LILI: Viona berseru, hampir seperti berteriak. Sesaat, yang kudengar hanya langkah cepatnya di belakangku saat kami berjalan di bawah terik matahari, 
+LILI: menyusuri jalan setapak di antara pepohonan, terus menuruni jalan menuju pasar.
+# END PROLOG (item 'Gigi' sudah ada di inventory)
+END: Prolog
+
+# ---------------------------------------------------------------- A2 : tidak mengambil gigi
+LABEL: A2
+BG: CG Keranjang Terbuka berisi Gigi
+LILI: Aneh rasanya melihat sesuatu di dalam keranjang yang bukan milikku, apalagi bukan milik Mama.
+LILI: Tunggu... jangan-jangan ini gigi Mama? Apa ini tanda kalau giginya mulai copot seperti nenek-nenek di toko itu? Nggak... kan?
+LILI: Pasti aneh melihatnya tanpa giginya.
+LILI: Hmm… Gigi aneh yang jelas bukan milikku, bukan milik Mama, dan bukan pula milik adikku. Permukaannya berdebu dan terasa kasar seperti berpasir. 
+LILI: Baunya... benar-benar menyengat.
+
+BG: Jalanan di Pagi Hari
+LILI: Suara kepakan sayap peri terdengar jelas di telingaku. Aku pun bisa merasakan angin.
+SHOW: LILI winced open mouth
+LILI: Arghh..aku mulai sakit kepala…
+LILI: “Duh…ada apa dengan ku. Apa yang---”
+LILI: Sebelum aku menyadarinya, suara seseorang akhirnya terdengar jelas di telingaku. Suara itu semanis alunan kecapi para peri, dan selembut hembusan angin.
+SHOW: VIONA open mouth
+VIONA: “Lili, kamu ngapain? Kamu baik-baik saja?”
+SHOW: LILI default open mouth
+LILI: “….Aku baik-baik saja.”
+SHOW: VIONA worried open mouth
+VIONA: “Serius? Kelihatannya nggak…”
+SHOW: LILI default
+LILI: “Cuma pusing dikit. Itu saja.”
+SHOW: VIONA worried open mouth
+VIONA: “Cukup pusing untuk menjatuhkan keranjangmu?”
+
+BG: CG Keranjang
+LILI: Kalau bukan karena dia bilang, aku nggak akan tahu bahwa keranjang itu telah terlepas dari tanganku dan jatuh ke lantai
+LILI: Ada dorongan aneh yang membuatku bergerak cepat. Aku bahkan nggak sempat berpikir, hanya sadar ada sesuatu yang jatuh dari keranjang. 
+LILI: Tanpa banyak pikir, aku langsung memungutnya dan meraba permukaan gigi itu dengan tanganku.
+ITEM: Gigi
+
+BG: Jalanan di Pagi Hari
+SHOW: LILI default
+LILI: “Oh…”
+SHOW: LILI winced
+LILI{blur}: Rasa sakit yang tajam tiba-tiba menusuk kepalaku, membuatku meringis. Pandanganku mulai kabur.
+LILI{blur}: Ada bayangan-bayangan kabur di benakku, sesuatu yang terasa begitu akrab hingga membuat dadaku berdebar dan sesak. 
+LILI{blur}: Mataku terasa perih, seolah ada tekanan di balik bola mata. Ada sesuatu yang membuat perutku bergolak dengan cara yang terasa familiar. 
+LILI{blur}: Lalu, aroma tajam menusuk hidungku dan terus tercium cukup lama.
+SHOW: LILI default
+LILI: Ya... setelah beberapa saat, aku akhirnya bisa melihat cahaya dan merasakan kehangatan lagi. Aku pun bisa bernapas lega.
+SHOW: VIONA worried open mouth
+VIONA: “Tuh, kan! Kamu nggak baik-baik aja! Sini biar aku bantu—”
+SHOW: LILI default open mouth
+LILI: “Aku bisa bawa sendiri. Terimakasih. Aku harus cepat ke pasar.”
+SHOW: VIONA smile open mouth
+VIONA: “Aku ikut denganmu!”
+
+BG: Pasar dari Pemandangan Atas
+LILI: Tanpa mendengarkan sepatah kata pun atau menunggu dia menyusul, aku menyeret langkahku pergi. 
+LILI: Denyutan di balik mataku kembali mengingatkanku pada bayangan-bayangan samar yang baru saja kulihat.
+LILI: Viona berseru, hampir seperti berteriak. Sesaat, yang kudengar hanya langkah cepatnya di belakangku saat kami berjalan di bawah terik matahari, menyusuri jalan setapak di antara pepohonan, terus menuruni jalan menuju pasar.
+# END PROLOG (item 'Gigi' sudah ada di inventory)
+END: Prolog
+
+# =====================================================================
+#  PILIHAN B : Nggak usah, aku buru-buru
+# =====================================================================
+LABEL: B
+BG: Jalanan di Pagi Hari
+LILI: Meski terus meyakinkan diri bahwa ini bukan masalah, nyatanya hal ini tetap menggangguku. Dan itu sungguh menjengkelkan.
+LILI: Aku bersumpah nggak memasukkan apa pun ke dalam keranjang ini. Tapi entah kenapa, semakin banyak langkah yang kuturuni, semakin berat rasanya. 
+LILI: Seolah ada sesuatu yang membebani tubuhku, sampai bahuku terasa sakit menembus kain pakaian daunku.
+LILI: Aku berjalan terengah-engah, mendengar teriakan beberapa peri yang seharusnya sedang memetik bunga sebelum musim panas berakhir.
+LILI: Angin menyapu kulitku, sampai sebuah panggilan terdengar. Panggilan yang begitu akrab hingga membuatku berhenti di tempat.
+SHOW: LILI default open mouth
+LILI: “Viona, kamu berisik!”
+LILI: Aku berkata datar sambil menatap peri yang baru saja mendarat dengan mudah di depanku.
+LILI: Dia salah satu dari sedikit orang yang benar-benar mengenalku dan tahu kalau aku memang seperti ini. Entah kenapa, aku sudah bersikap begini sejak dulu. 
+LILI: Kurasa...
+SHOW: VIONA smile open mouth
+VIONA: “Lili, sudah ku duga akan melihatmu di sini! Mau ke pasar, kan?”
+SHOW: LILI default
+LILI: “Nggak. Ke kuburan.”
+SHOW: VIONA worried
+VIONA: “…Kenapa kamu kayak gini?”
+SHOW: LILI default
+LILI: Aku tak menanggapi desahan kesalnya. Lalu, aku merasakannya menggenggam pegangan keranjangku.
+SHOW: LILI default open mouth
+LILI: “Kamu ngapain…?”
+SHOW: VIONA smile open mouth
+VIONA: “Tentu saja membantumu! Sebagai sahabatmu yang melihatmu cemberut dan lesu di pagi hari, aku nggak mungkin membiarkanmu menderita di bawah terik matahari, kan?”
+SHOW: LILI default
+LILI: “Kamu bertingkah seperti orang dewasa yang bisa dipercaya.”
+LILI: Meski begitu, aku bisa memahami sedikit kekhawatiran di mata Viona saat kubiarkan kedua tanganku terkulai di sisi tubuh dan kembali menghela napas. 
+LILI: Dia memang keras kepala, dan aku tak tahu bagaimana bisa melawannya.
+
+BG: Jalanan di Pagi Hari
+LILI: Namun, saat mulai mengikutinya, tiba-tiba terdengar dering tajam di telingaku. Suara itu menusuk sampai ke dalam kepalaku, membuatku memejamkan mata erat-erat.
+LILI: Pandanganku berdenyut meski yang kulihat hanya kegelapan. Saat membuka mata, pandanganku langsung tertuju pada keranjang di tangan Viona.
+LILI: Gelisah, cemas, aku merasa harus mengambilnya kembali sekarang juga. 
+LILI: Tanpa pikir panjang, aku mempercepat langkah dan mengulurkan tangan.
+LILI: Viona menjerit kecil saat aku merebut keranjang itu kembali. Dia berdiri di sana dengan wajah terkejut, sama sepertiku.
+SHOW: LILI default
+LILI: “Maaf...”
+LILI: Aku menelan ludah dengan susah payah.
+SHOW: LILI default open mouth
+LILI: “Aku bisa bawa sendiri. Terimakasih. Aku harus cepat ke pasar.”
+SHOW: VIONA smile open mouth
+VIONA: “Aku ikut denganmu!”
+
+BG: Pasar dari Pemandangan Atas
+LILI: Viona berseru, hampir seperti berteriak. Sesaat, yang kudengar hanya langkah cepatnya di belakangku saat kami berjalan di bawah terik matahari, menyusuri jalan setapak di antara pepohonan, terus menuruni jalan menuju pasar.
+# END PROLOG (belum ada item yang masuk ke inventory)
+END: Prolog

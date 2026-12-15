@@ -1,0 +1,168 @@
+# =====================================================================
+#  CHAPTER 4  -  One Winged Human
+#  Diterjemahkan dari "Naskah Gameplay Detail (Chapter 4)".
+#  Perintah / tag baru di chapter ini:
+#    PASSWORD: nama_level          mainkan password-input (prefab di Resources/PasswordLevels)
+#    POPUPTAP: Nama Item           pemain harus menyentuh objek pop-up yang sedang tampil; objek lalu berganti jadi item itu
+#    LILI{blurall;crack=5}: teks   blur pada BG DAN karakter + retakan penuh (kotak dialog tetap aman)
+#  Karakter versi manusia memakai nama LILI_Human / MAMA_Human / WILL_Human.
+#
+#  Catatan untuk Epilog: pilihan di blok CHOICE bertanda (menerima) / (menolak) dihitung nanti saat Epilog dibuat.
+# =====================================================================
+
+BGM: bgm_chapter4
+
+# ---------------------------------------------------------------- Pagi sebelum fajar
+BG: Kamar Lili Jendela Malam
+SHOW: LILI default
+POPUP: Sisir dan Foto
+LILI: Aku nggak benar-benar tidur. Sepanjang malam, aku berbaring dengan sisir dan foto robek di atas selimut, menatap keduanya seolah mereka akan memberiku jawaban.
+LILI: Namun, nggak ada apa-apa.
+POPUP: hide
+LILI: Saat langit mulai memucat menjelang fajar, aku sudah memutuskan sesuatu, meski belum tahu apa namanya. Aku hanya tahu, aku nggak mau lagi menunggu tubuhku sendiri untuk mengungkapkan semuanya.
+SHOW: LILI default open mouth
+LILI: “Baiklah. Jika nggak ada yang memberitahuku apa-apa, aku akan mencarinya sendiri.”
+
+# ---------------------------------------------------------------- Kamar Mama
+BG: Kamar Mama
+LILI: “…..”
+SHOW: LILI winced
+LILI: Mama nggak ada di sini. Aku nggak tanya ke mana dia pergi sepagi ini. Mungkin ada urusan atau sekedar jalan-jalan seperti biasa saat rumah terasa terlalu sunyi.
+SHOW: LILI default
+LILI: Aku nggak mau sia-siakan kesempatan ini.
+LILI: Sejak sisir itu, aku belum benar-benar memperhatikan ruangan ini. Namun, mataku kini langsung tertuju pada sesuatu yang selama ini kuhindari: lemari kayu tua di sudut kamar.
+SHOW: LILI default open mouth
+LILI: “Apa yang Mama sembunyikan…”
+
+# ---------------------------------------------------------------- Hidden-Object Room-Shifting (3 ruangan, 20 objek, ada Secret Object)
+HIDDEN: Chapter4_RoomShifting
+
+# ---------------------------------------------------------------- Brankas terkunci
+BG: Kamar Mama Lemari Terbuka
+SHOW: LILI winced open mouth
+POPUP: Locked Box
+LILI: “Brankas ini terkunci dengan angka sandi…kira-kira apa di dalamnya??? Bagaimana aku mencari tahu kombinasi angkanya??”
+POPUP: hide
+POPUP: Kumpulan Notes
+LILI: “Dan apa maksud dari semua catatan ini?? Aneh sekali…”
+POPUP: hide
+
+# ---------------------------------------------------------------- Password-Input (sandi 8704)
+PASSWORD: Chapter4_LockedBox
+
+# ---------------------------------------------------------------- Isi kotak
+BG: CG Kotak Terbuka isi Setumpuk Amplop dan Kertas Terlipat
+LILI: Kunci itu berbunyi klik saat terbuka, seolah sudah kucoba seratus kali, padahal mungkin baru tiga atau empat kali.
+LILI: Jantungku berdebar kencang hingga terasa di tenggorokan kotak kecil itu akhirnya terbuka.
+LILI: Aku mengambil kertas terlipat itu terlebih dahulu.
+
+BG: CG Kotak Terbuka isi Setumpuk Amplop
+POPUP: Kertas Terlipat
+LILI: Entah bagaimana, jari-jariku sudah tahu bahkan sebelum membukanya bahwa kertas inilah kunci dari semuanya.
+POPUPTAP: Death Certificate
+SHOW: LILI default open mouth
+LILI: “A…..a—apa? A—akta ke—matian?”
+LILI: “Akta kematian????”
+SHOW: LILI winced open mouth
+LILI: “Nggak. Nggak, itu bukan—itu nggak—Aku nggak tahu ini punya siapa, aku nggak—kenapa rasanya seperti—”
+CHOICE: Baca semua amplop lainnya yang belum terbuka => CH4_A #accept | Cukup, bawa semuanya pergi saja => CH4_B #reject
+
+# ---- Pilihan A (menerima)
+LABEL: CH4_A
+BG: CG Lili membuka amplop
+LILI: Tanganku bergerak lebih cepat dari pikiranku. Aku merobek amplop pertama dengan kasar, sesuatu yang nggak pernah kulakukan sebelumnya.
+LILI: Di dalamnya ada puluhan kartu belasungkawa, semuanya ditujukan kepada nama yang tertutup sebagian oleh jari-jariku yang gemetar.
+LILI: Isinya hampir sama: kami turut berduka atas kepergian orang yang Anda cintai.
+LILI: Kepergian? Kepergian siapa?
+LILI: Aku nggak sanggup membaca lebih dari tiga baris sebelum harus berhenti untuk mengatur napas. Kata-kata itu berlalu begitu cepat hingga sulit kupahami.
+
+BG: CG Lili memeluk tumpukan amplop
+LILI: Meski begitu, aku tetap mengumpulkan semuanya—sertifikat, kartu-kartu, semuanya—lalu memeluknya erat di dada, seolah semua itu akan lenyap jika kulepaskan.
+ITEM: Akta Kematian
+GOTO: CH4_LANJUT
+
+# ---- Pilihan B (menolak)
+LABEL: CH4_B
+BG: CG Lili mengumpulkan amplop
+LILI: Aku nggak sanggup. Aku benar-benar nggak mampu membuka yang lainnya.
+LILI: Aku mengumpulkan sertifikat, kotak kayu, dan apa pun yang terdekat, lalu memeluk semuanya erat-erat sebelum kakiku lemas.
+LILI: Apa pun isi amplop-amplop itu, biarlah tetap tertutup. Ada hal-hal yang belum siap kita hadapi, bahkan saat kita sudah berdiri tepat di hadapannya.
+ITEM: Akta Kematian
+
+# ---------------------------------------------------------------- Cermin retak: perubahan dunia
+LABEL: CH4_LANJUT
+BG: Cermin Retak Lili 2
+SHOW: LILI winced
+LILI: Aku nggak ingat berjalan kembali ke kamarku. Aku hanya tahu aku sekarang di sini.
+SHOW: LILI annoyed
+LILI: “Oke. Oke. Sudahlah, tunjukkan saja. Apa pun itu. Aku sudah muak terus merasa hampir tahu.”
+SHOW: LILI winced
+LILI: Rasa nyeri di belakang mataku semakin kuat bahkan sebelum aku selesai bicara. Kali ini lebih cepat dan tajam, seolah tubuhku hanya menunggu izin untuk melepaskan semua yang selama ini ditahannya.
+SHOW: LILI annoyed
+LILI: “Arghh…”
+LILI{blurall;crack=5}: Lututku lemas. Aku berpegangan pada tepi meja hingga buku-buku jariku memutih, napasku pendek dan terengah-engah.
+LILI{blurall;crack=5}: Aku memejamkan mata erat-erat, berusaha menghindari semuanya. Tubuhku meringkuk menahan sakit, seolah itu bisa meredakannya.
+LILI{blurall;crack=5}: “Tolong—biarkan aku melihatnya saja—”
+LILI{blurall;crack=5}: Aku nggak tahu kepada siapa aku memohon. Entah aku ingin mengingatnya atau justru ingin semua ini berhenti. Mungkin keduanya. Mungkin memang nggak ada bedanya.
+
+BG: Layar Hitam
+CENTER: Aku membuka mataku.
+SKIN: human
+
+# ---------------------------------------------------------------- Dunia Realita (semua karakter jadi manusia)
+BG: CG Cermin Retak Pantulan Lili Manusia
+LILI: Gadis di cermin itu memiliki wajahku. Matanya sama, begitu pula kerutan cemas di antara alis dan lingkaran lelah di bawah matanya.
+LILI: Namun, rambutnya panjang dan bergelombang lembut hingga melewati bahu, berbeda dari rambutku selama ini.
+LILI: Perlahan, aku mengangkat tangan ke kepala, masih nggak percaya. Jari-jariku menyentuh ikal yang sama seperti di cermin. Nyata. Berat. Milikku.
+
+BG: Kamar Lili Dunia Nyata Cerminnya Retak
+SHOW: LILI_Human winced open mouth
+LILI: “Itu bukan—itu tidak terlihat seperti—”
+
+BG: CG Cermin Retak Pantulan Lili Manusia
+LILI: Kaca retak itu memantulkan wajahku—atau wajah orang asing yang mirip denganku—dalam belasan pecahan.
+LILI: Di balik rasa takut dan kebingungan yang masih berdenyut di kepalaku, perlahan muncul sesuatu yang lebih tenang.
+LILI: Bukan sekadar keterkejutan, melainkan perasaan seperti mengenali sesuatu.
+LILI: Seperti mengingat sebuah kata sesaat sebelum mengucapkannya.
+
+BG: Layar Hitam
+CENTER: Aku berkedip.
+
+BG: CG Lili Manusia
+LILI: Sesaat, aku hanya terdiam menatap gadis di cermin itu.
+LILI: Nggak bersayap. Nggak ada telinga runcing.
+LILI: Hanya aku.
+LILI: Manusia.
+LILI: Entah mengapa, rasanya begitu akrab.
+LILI: Lalu—
+
+BG: Kamar Lili Dunia Nyata Jendela Pagi
+SHOW: MAMA_Human default open mouth
+MAMA: “Lili? Kamu bangun pagi sekali hari ini..”
+SHOW: LILI_Human default open mouth
+LILI: “Ma….apakah aku selalu seperti ini?”
+SHOW: MAMA_Human default
+MAMA: “…..”
+SHOW: MAMA_Human default open mouth
+MAMA: “Kamu selalu dirimu.”
+SHOW: LILI_Human default
+LILI: Aku nggak tahu apa maksudnya itu
+LILI{sfx=small_footsteps}: Sebelum aku sempat bertanya, langkah kaki kecil datang..
+SHOW: WILL_Human default open mouth
+WILL: “Kak?”
+WILL: “Kok kakak sudah bangun?”
+SHOW: LILI_Human default open mouth
+LILI: “Nggak bisa tidur.”
+SHOW: WILL_Human default open mouth
+WILL: “Ayo makan bersama.”
+SHOW: MAMA_Human default open mouth
+MAMA: “Ayo, Lili.”
+SHOW: LILI_Human default
+LILI: Aku menatap cermin satu kali lagi. Gadis yang menatap balik padaku itu masih terasa asing, tapi kali ini aku nggak berpaling.
+SHOW: LILI_Human default open mouth
+LILI: “…Baiklah.”
+
+BG: Layar Hitam
+CENTER: Mungkin aku ingat.
+
+END: Chapter4

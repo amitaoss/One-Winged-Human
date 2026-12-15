@@ -1,0 +1,258 @@
+# =====================================================================
+#  CHAPTER 1  -  One Winged Human
+#  Diterjemahkan dari "Naskah Gameplay Detail (Chapter 1)".
+#  Perintah baru di chapter ini:
+#    POINTCLICK: nama_level        mainkan point-and-click (prefab di Resources/PointClickLevels)
+#    POPUP: Nama Item              pop-up objek di tengah layar (slide in dari bawah)
+#    POPUP: hide                   pop-up keluar (slide out ke bawah)
+#    IFITEM: Item => LABEL         kalau item ada di inventory, lompat ke LABEL
+# =====================================================================
+
+BGM: bgm_chapter1
+
+# ---------------------------------------------------------------- Visual Novel: di pasar
+BG: Pasar Ramai
+LILI: Matahari terasa terik saat aku berusaha menerobos kerumunan. Suara riuh di sekitarku terkadang terasa terlalu bising.
+LILI: Beban keranjang di tanganku terasa berat, tapi entah kenapa, aku juga merasakan beban yang sama di dalam diriku. Aku bahkan nggak tahu bagaimana menjelaskannya... rasanya….berat banget.
+SHOW: VIONA smile wide
+VIONA: “Lili, lihat!”
+LILI: Tarikan kecil di tanganku membuatku menoleh ke arah yang ditunjuk Viona.
+
+BG: Bagian Dalam Pasar
+SHOW: VIONA smile wide
+VIONA: “Cantik sekali, ya? Gelang yang terbuat dari kristal — pasti Mama-mu akan suka, kan?”
+SHOW: LILI annoyed
+LILI: “Viona, kita nggak punya waktu untuk itu, ini sudah mau kesiangan —”
+SHOW: VIONA open mouth
+VIONA: “Ayolah, setidaknya kamu harus melakukan sesuatu untuk Mama-mu, kan?”
+LILI: Mendengar itu, alisku berkedut dan aku meliriknya dengan tajam.
+SHOW: LILI default
+LILI: “Nah, kalau begitu, bagaimana kalau ada sesuatu untukku juga?”
+LILI: Tapi namanya juga Viona. Entah kenapa, dia terlihat ceria sekali selama beberapa minggu terakhir. Aku lupa kapan tepatnya itu dimulai. Rasanya, dia memang selalu seperti ini.
+SHOW: VIONA smile
+VIONA: “Kamu juga boleh ambil sesuatu buat dirimu sendiri! Kita nggak pernah tahu bakal menemukan apa. Justru itu serunya!”
+LILI: Tak lama kemudian, dia menarik tanganku lebih kuat dan menerobos kerumunan. Sayapnya terlipat rapat agar tak menarik perhatian. Sambil mendengus, dia akhirnya berhenti di depan kios itu.
+
+BG: Kios Perhiasan
+LILI: Peri tua itu tersenyum dan mengangguk, lalu merentangkan tangan seolah memamerkan harta paling berharga di dunia.
+LILI: Mungkin, gelang-gelang itu memang harta karunnya. Dia nggak berkata apa-apa lagi, hanya menyipitkan mata saat tatapan kami bertemu.
+LILI: Aneh. Rasanya seperti ada yang meremas tulang rusukku saat dia menatap jauh ke dalam hatiku dengan mata segelap kolam itu.
+SHOW: VIONA smile wide
+VIONA: “Lili, lihat!”
+VIONA: “Dia punya warna favorit semua anggota keluargamu!”
+SHOW: LILI default open mouth
+LILI: “Kamu ingat warna favorit semua anggota keluargaku? Bukankah kamu agak seperti stalker?”
+SHOW: VIONA pout
+VIONA: “Huft…berbicara seolah-olah aku nggak pernah bersamamu sejak dulu selamanya.”
+SHOW: LILI scoff
+LILI: “ ‘Selamanya’ itu kata yang aneh. Nggak ada yang abadi, nggak ada yang hidup selamanya. Jadi, aku nggak mengenalmu sejak dulu kala. Aku mengenalmu sejak—”
+SHOW: LILI winced open mouth
+LILI: Entah kenapa, rasanya ada sesuatu yang menghalangi pikiranku. Sejak kapan aku dan Viona saling mengenal?
+SHOW: LILI winced
+LILI: Kapan... dan siapa yang mempertemukan kami? Aku meringis, berusaha mengingat setiap kenangan bersama orang yang kusebut sahabat terbaikku.
+SHOW: VIONA smile
+VIONA: “Sudahlah, jangan berpikir melulu! Sekarang kamu sahabat terbaikku. Aku ingin kamu membelikan sesuatu yang disukai keluargamu dan membuat mereka bahagia!”
+LILI: Aku hanya menghela napas dan memutar mata. Sisa sakit kepala tadi masih terasa saat aku melirik gelang-gelang cantik di balik rak kaca bening.
+
+BG: Kios Perhiasan
+LILI: Viona mencoba membuka pintu kecil rak itu, tapi sia-sia. Raknya terkunci, dan dia nggak cukup kuat untuk membukanya.
+SHOW: VIONA duh gimana ya
+VIONA: “Hehe... peri penjual itu cuma melihatku kesulitan membukanya. Menurutmu, apa dia ingin bilang kalau kita harus berusaha sendiri?”
+SHOW: LILI default
+LILI: *sigh*
+SHOW: LILI default open mouth
+LILI: “Ayo, selesaikan saja ini.”
+
+# ---------------------------------------------------------------- Point-and-Click 1: Meja Kios Perhiasan
+POINTCLICK: Chapter1_MejaKios
+
+# ---------------------------------------------------------------- Visual Novel: gelang kristal
+BG: Bagian Dalam Pasar
+SHOW: VIONA default
+VIONA: “Ngomong-ngomong soal usaha…”
+POPUP: Gelang Kristal
+LILI: Rasanya sulit dipercaya benda ini bisa menarik perhatianku begitu kuat, seolah memanggilku dan terasa begitu akrab saat kuamati dari dekat.
+LILI: Kristal-kristalnya indah, seperti yang pernah kulihat di dekat rumahku. Sinar matahari memantul darinya, menciptakan warna yang memanjakan mata.
+SHOW: VIONA smile wide
+VIONA: “Wow, Mama-mu pasti sangat suka…”
+POPUP: hide
+SHOW: LILI default open mouth
+LILI: “Bagaimana kamu tahu?”
+SHOW: VIONA smile
+VIONA: “Aku sahabatmu! Aku sudah ribuan kali bilang begitu, bisakah kamu menerimanya satu kali ini saja?”
+SHOW: LILI annoyed
+LILI: Aku menghela napas tanpa menanggapi sindirannya, lalu menyelipkan gelang itu ke dalam tas daun di pinggangku.
+ITEM: Gelang Kristal
+SHOW: LILI default
+LILI: “Mari beli sesuatu untuk dimakan dulu.”
+
+BG: Bagian Dalam Pasar
+LILI: Aku nggak perlu mendengar langkah kaki Viona untuk tahu dia berjalan di belakangku. Energinya yang ceria seperti sinar matahari. Jujur, itu agak…menyebalkan.
+LILI: Menyebalkan melihat betapa mudahnya dia bersikap riang tanpa takut akan hal buruk yang mungkin terjadi.
+LILI: Aku melirik kios-kios di pasar yang ramai, merasakan panas matahari perlahan menyengat kulitku. Setiap kali penjual mencengkeram lenganku dan menarikku ke samping, aku langsung menjauh.
+LILI: Suara orang-orang semakin ramai, bercampur dengan tawa anak-anak yang terdengar begitu riang. Tanpa sadar, aku menoleh ke arah mereka. Andai saja aku nggak melakukannya.
+
+BG: Pasar Ramai Ada Ayah Peri
+LILI: Seorang ayah tersenyum lebar sambil merangkul anak-anaknya. Dia bahkan mengibaskan tangannya sedikit, seolah memamerkan kekuatannya.
+LILI: Suasananya hangat. Mereka bahagia. Mereka tertawa.
+LILI: Tapi aku nggak... Ada perasaan buruk yang menggerogoti hatiku, sesuatu yang nggak bisa kuungkapkan dengan kata-kata.
+LILI: Kenapa aku merasa seperti ini? Pernahkah aku merasakan kehangatan seperti ini sebelumnya? Bersama adik laki-lakiku?
+LILI: Nggak. Tapi... apakah sosok seperti itu pernah ada dalam hidupku?
+LILI: Aku bisa mendengar tawa sang ayah dan kepakan sayapnya yang bergema di udara. Tapi, di mana—di mana milikku??
+SHOW: VIONA default
+VIONA: “Kamu lihatin apa?”
+VIONA: “Katamu, Mama-mu dan adikmu menunggu, kan?”
+SHOW: LILI default
+LILI: “Ya…”
+SHOW: VIONA default open mouth
+VIONA: “Kalau gitu kita harus cepat. Kamu masih harus belanja makanan, kan? Ayo!”
+
+# ---------------------------------------------------------------- Point-and-Click 2: Food Stall
+POINTCLICK: Chapter1_FoodStall
+
+# ---------------------------------------------------------------- Visual Novel: pasar sepi
+BG: Pasar Sepi
+LILI: Matahari makin tinggi, menyingkirkan awan-awan di sekitarnya dan bersinar terang seperti ratu di singgasananya. Sayangnya, aku nggak bisa bilang aku merasakan hal yang sama.
+LILI: Berjalan di tanah yang panas dengan kedua kaki terasa melelahkan, apalagi saat semua peri di sekitarku bisa terbang begitu saja.
+LILI: Aku merasa seperti orang asing di antara mereka. Jadi, lebih baik kuabaikan saja tatapan mereka, apa pun yang tersembunyi di baliknya.
+LILI: Kasihan? Mungkin.
+LILI: Mereka yang nggak tahu ceritanya akan merasa kasihan pada peri nggak bersayap. Atau mungkin mereka sebenarnya tahu.
+LILI: Desa ini nggak sebesar ibu kota. Semua orang saling mengenal, bahkan sampai ke nenek-nenek mereka.
+
+# ---------------------------------------------------------------- Percabangan: sudah / belum punya item 'Gigi' (dari Prolog)
+IFITEM: Gigi => GIGI_SUDAH
+
+# ---- Rute: BELUM punya item 'Gigi'
+BG: Pasar Sepi
+SHOW: LILI default
+LILI: Pikiranku terus dipenuhi hal-hal aneh yang terjadi hari ini.
+LILI: Wanita tua di kios gelang, dan Viona.
+SHOW: LILI annoyed
+LILI: Ah, lupakan yang kedua. Dia memang sudah aneh sejak dulu.
+SHOW: VIONA worried
+VIONA: “Kamu bertingkah aneh lagi…”
+SHOW: LILI default
+LILI: “Bukankah kamu harus ke suatu tempat hari ini?”
+LILI: Tanyaku sambil perlahan menunduk, merasakan keranjang di tanganku makin berat.
+LILI: Meski hanya berisi sedikit ini dan itu, keranjang ini terasa seberat karung beras. Aku mengangkatnya sedikit, menekuk jari-jariku sambil mengerutkan kening.
+SHOW: LILI default open mouth
+LILI: “Sumpah, semakin diisi barang sedikit saja, semakin berat banget…arrghh”
+
+BG: Keranjang Nutup Pasar
+LILI: Nggak mungkin keranjang ini nggak ada apapun selain belanjaan sedikit tadi, tapi aku juga nggak tahu apa isinya.
+LILI: Kalau bukan aku yang memasukkannya, lalu siapa? Dan benda apa itu? Mama pasti akan memberitahuku kalau dia memasukkan sesuatu ke dalamnya.
+LILI: Dengan hati-hati, aku berjongkok hingga celanaku terkena debu tanah. Lalu, kuulurkan tangan untuk membuka tutup keranjang itu.
+LILI: Hanya berisi beberapa belanjaan tadi dan….apa??
+
+BG: CG Keranjang Gigi dan Sayuran
+LILI: Gigi?
+LILI: Aneh banget…Bagaimana bisa ada gigi di sini…
+
+BG: Pasar Sepi
+ITEM: Gigi
+LILI: Jadi, aku mengambil gigi itu. Gigi aneh yang jelas bukan milikku, bukan milik Mama, dan bukan pula milik adikku. Permukaannya berdebu dan terasa kasar seperti berpasir. Baunya... benar-benar menyengat.
+LILI: ….Tunggu…
+LILI: Bau yang menyengat?
+LILI{blur}: Rasa sakit yang tajam tiba-tiba menusuk kepalaku, membuatku meringis. Pandanganku mulai kabur saat keranjang itu terlepas dari bahuku.
+LILI{blur}: Ada bayangan-bayangan kabur di benakku, sesuatu yang terasa begitu akrab hingga membuat dadaku berdebar dan sesak. Mataku terasa perih, seolah ada tekanan di balik bola mata. Ada sesuatu yang membuat perutku bergolak dengan cara yang terasa familiar. Lalu, aroma tajam menusuk hidungku dan terus tercium cukup lama.
+SHOW: VIONA worried
+VIONA: “Lili!”
+LILI: Aku bisa melihat kekhawatiran di mata Viona, sementara air mata nyaris jatuh dari pipiku, yang kemudian kuusap segera dengan punggung tanganku.
+SHOW: LILI winced
+LILI: “Aku baik-baik saja.”
+GOTO: CH1_LANJUT
+
+# ---- Rute: SUDAH punya item 'Gigi'
+LABEL: GIGI_SUDAH
+BG: Pasar Sepi
+SHOW: LILI default
+LILI: Pikiranku terus dipenuhi hal-hal aneh yang terjadi hari ini.
+LILI: Gigi itu, wanita di kios gelang, dan Viona.
+SHOW: LILI annoyed
+LILI: Ah, lupakan yang terakhir. Dia memang sudah aneh sejak dulu.
+SHOW: VIONA worried
+VIONA: “Kamu bertingkah aneh lagi…”
+SHOW: LILI default
+LILI: “Bukankah kamu harus ke suatu tempat hari ini?”
+SHOW: VIONA default open mouth
+VIONA: “Nggak, kok. Kemarin aku sudah bilang kepadamu bahwa hari ini mau membantumu, dan hari-hari berikutnya. Mama-mu juga pasti akan senang, lho?”
+SHOW: LILI default open mouth
+LILI: “Kamu berbicara seolah-olah kamu itu semacam penyelamat, aku cuma lagi belanja bahan makanan.”
+SHOW: VIONA default open mouth
+VIONA: “Iya, belanja kebutuhan untuk upacara. Kamu kira aku nggak bakal ingat?”
+SHOW: LILI default
+LILI: Mendengar kata itu, aku langsung berhenti dan menatap tajam Viona. Aku tak bisa menyembunyikan rasa sesak di dada saat nama itu disebut.
+LILI: Pikiranku terus berputar, mengulang hal yang sama, sampai akhirnya aku mengembuskan napas kasar.
+SHOW: LILI default open mouth
+LILI: “Tidak ada upacara atau perayaan apapun, ulang tahun semua anggota keluargaku sudah lewat.”
+SHOW: VIONA default
+VIONA: “…..”
+LILI: Dan begitu saja, Viona nggak mengucapkan sepatah kata pun lagi.
+LILI: Awalnya, aku merasa telah menyakitinya. Aku bahkan hampir merasa bersalah.
+LILI: Namun, entah mengapa, aku yakin dia tahu alasan di balik kata-kataku. Jadi, kuhentikan pembicaraan itu dan melanjutkan perjalanan pulang, meninggalkan pasar yang ramai dan panas.
+
+# ---------------------------------------------------------------- Kedua rute bertemu di sini
+LABEL: CH1_LANJUT
+BG: Sunset di Ladang Bunga
+LILI: Aku tahu, sejak membiarkan Viona melihat sisi rapuhku, aku tak akan bisa menyingkirkannya dari hidupku.
+LILI: Dia terus menempel seperti parasit, menguras sisa energiku.
+LILI: Dia terus mendesak, berbicara, dan bertanya, sampai akhirnya aku mendengar lagi kata-kata yang sudah akrab di telingaku sejak kecil.
+
+BG: Jalanan Woods Day
+SHOW: VIONA default open mouth
+POPUP: LogoFTI
+VIONA: "Kamu tahu? di FTI UNTAR, ada satu bidang peminatan yang suka mengadakan event-event seru..."
+POPUP: hide
+SHOW: LILI default open mouth
+LILI: “Kamu bicarain apa, sih?"
+SHOW: VIONA smile open mouth
+POPUP: LogoGD
+VIONA: "Di Game Development UNTAR, kamu bisa berkunjung untuk bermain salah satu event rutin mereka."
+POPUP: hide
+POPUP: LogoTGIB
+VIONA: "TGIB dibuka untuk semua orang setiap hari Jumat, sesekali kita harus datang!"
+POPUP: hide
+VIONA: "Tak hanya itu, kamu juga bisa mengunjungi mereka di Instagram @gamedevuntar untuk melihat banyak event-event lainnya yang mereka adakan!"
+SHOW: LILI default open mouth
+LILI: "Kenapa kamu tiba-tiba membicarakan ini?"
+SHOW: VIONA default open mouth
+VIONA: "Ayolah, Lili. Kamu butuh bersenang-senang."
+SHOW: VIONA smile open mouth
+POPUP: LogoFSRD
+VIONA: "Selain itu, di FSRD UNTAR juga ada program studi yang suka mengadakan event."
+POPUP: hide
+POPUP: LogoDKV
+VIONA: "DKV UNTAR sering mengadakan event-event yang memamerkan karya-karya terbaik oleh mahasiswanya."
+POPUP: hide
+SHOW: VIONA smile 
+VIONA: "Kamu bisa mengunjungi mereka di Instagram @dkvuntar untuk melihat event-event menarik yang mereka adakan!."
+SHOW: VIONA worried
+VIONA: “Aku mohon, Lili. Kamu nggak baik-baik saja!" 
+VIONA: "Jadi, tolong jangan bilang begitu atau berbohong soal kesehatanmu.”
+VIONA: “Keluargamu membutuhkanmu, tahu? Kamu adalah tumpuan mereka. Kalau kamu sakit, bagaimana dengan yang lain?”
+VIONA: “Bagaimana mereka memenuhi kebutuhan sehari-hari? Jadi, tolong jaga dirimu baik-baik—”
+SHOW: LILI annoyed
+LILI: “Oh, DEMI BINTANG-BINTANG!”
+LILI: “Kenapa kamu dan semua orang selalu menganggap aku yang harus mengurus semua orang?”
+LILI: “Bagaimana dengan mereka? Bagaimana dengan Mama? Pernahkah kamu mengatakan hal yang sama kepadanya tentang aku? Nggak!”
+SHOW: LILI mad open mouth
+LILI: “Pernahkah kamu membayangkan betapa menyakitkannya harus berjalan kaki sambil memikirkan cara agar bisa bertahan hidup sehari lagi?”
+LILI: “Pernahkah kamu tahu rasanya ditolak berkali-kali saat melamar kerja hanya karena aku nggak punya apa yang kamu punya? Nggak!”
+SHOW: LILI mad
+LILI: Aku berdiri tegak di hadapannya, dengan amarah, rasa malu, dan kesedihan yang bercampur menjadi satu. Emosi itu begitu kuat sampai nggak sanggup lagi kutahan.
+LILI: Aku benci ini. Aku benci perasaan seperti ini.
+SHOW: LILI mad open mouth
+LILI: “Kamu nggak tahu apa-apa tentang aku atau keluargaku, Viona!”
+LILI: “Kamu nggak tahu betapa inginnya aku berhenti dari pekerjaan bergaji rendah itu hanya karena aku nggak bisa terbang!”
+LILI: “Jadi, berhenti mencoba membantuku! Kalau benar-benar ingin membantuku, tutup mulutmu!”
+SHOW: LILI annoyed
+LILI: Saat itu, aku membeku. Kata-kataku sendiri membuatku terdiam sejenak. Napasku terhenti, sementara angin berembus pelan di antara kami.
+LILI: Aku nggak boleh lupa bahwa keluargaku membutuhkanku. Tentu saja mereka membutuhkanku. Itulah kenapa harus pulang.
+LILI: Tak ada satu pun kata-kata Viona yang salah, tapi dalam pikiranku, dia tetap salah.
+LILI: Salah, salah, salah.
+SHOW: LILI default
+LILI: Aku mengerjap beberapa kali, lalu berbalik, mengambil keranjang-keranjangku, dan mulai berjalan.
+SHOW: LILI default open mouth
+LILI: “Maaf…Aku nggak seharusnya berkata begitu.”
+
+END: Chapter1

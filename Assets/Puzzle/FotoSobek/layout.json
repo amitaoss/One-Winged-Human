@@ -1,0 +1,54 @@
+{
+  "photoWidth": 2048,
+  "photoHeight": 1536,
+  "pieces": [
+    {
+      "name": "Potongan 1",
+      "file": "Potongan1.png",
+      "x": 133,
+      "y": 394,
+      "w": 1010,
+      "h": 636
+    },
+    {
+      "name": "Potongan 2",
+      "file": "Potongan2.png",
+      "x": 0,
+      "y": 940,
+      "w": 1624,
+      "h": 596
+    },
+    {
+      "name": "Potongan 3",
+      "file": "Potongan3.png",
+      "x": 0,
+      "y": 0,
+      "w": 1198,
+      "h": 997
+    },
+    {
+      "name": "Potongan 4",
+      "file": "Potongan4.png",
+      "x": 1109,
+      "y": 395,
+      "w": 458,
+      "h": 584
+    },
+    {
+      "name": "Potongan 5",
+      "file": "Potongan5.png",
+      "x": 1090,
+      "y": 401,
+      "w": 958,
+      "h": 1135
+    },
+    {
+      "name": "Potongan 6",
+      "file": "Potongan6.png",
+      "x": 1108,
+      "y": 0,
+      "w": 940,
+      "h": 480
+    }
+  ]
+}

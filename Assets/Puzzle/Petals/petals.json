@@ -1,0 +1,51 @@
+{
+ "boxWidth": 384,
+ "boxHeight": 368,
+ "petals": [
+  {
+   "name": "Kelopak 1",
+   "white": "Kelopak1.png",
+   "black": "KelopakHitam1.png",
+   "cx": 0.215,
+   "cy": 0.2669,
+   "w": 142,
+   "h": 146
+  },
+  {
+   "name": "Kelopak 2",
+   "white": "Kelopak2.png",
+   "black": "KelopakHitam2.png",
+   "cx": 0.5652,
+   "cy": 0.2829,
+   "w": 98,
+   "h": 140
+  },
+  {
+   "name": "Kelopak 3",
+   "white": "Kelopak3.png",
+   "black": "KelopakHitam3.png",
+   "cx": 0.2533,
+   "cy": 0.7618,
+   "w": 142,
+   "h": 95
+  },
+  {
+   "name": "Kelopak 4",
+   "white": "Kelopak4.png",
+   "black": "KelopakHitam4.png",
+   "cx": 0.8656,
+   "cy": 0.251,
+   "w": 80,
+   "h": 148
+  },
+  {
+   "name": "Kelopak 5",
+   "white": "Kelopak5.png",
+   "black": "KelopakHitam5.png",
+   "cx": 0.7406,
+   "cy": 0.7937,
+   "w": 146,
+   "h": 116
+  }
+ ]
+}

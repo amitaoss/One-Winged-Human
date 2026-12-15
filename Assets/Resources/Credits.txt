@@ -1,0 +1,89 @@
+<size=72><b>ONE WINGED HUMAN</b></size>
+
+
+<b>Game Developer</b>
+Amita Ratu Osswald (NIM 535230019)
+
+<b>Dosen Pembimbing</b>
+1. Darius Andana Haris, S.Kom., M.TI.
+2. Ir. Jeanny Pragantha, M.Eng.
+
+<size=72><b>Program Studi Teknik Informatika</b></size>
+
+<size=72><b>Fakultas Teknologi Informasi</b></size>
+
+<size=72><b>Universitas Tarumanagara</b></size>
+
+<b>Arts Designer</b>
+Maurensia Yusela (NIM 625230052)
+
+<b>Dosen Pembimbing</b>
+1. Andreas, S.Sn., M.Ds.
+2. Darius Andana Haris, S.Kom., M.TI.
+
+<size=72><b>Program Studi Desain Komunikasi Visual</b></size>
+
+<size=72><b>Fakultas Seni Rupa dan Desain</b></size>
+
+<size=72><b>Universitas Tarumanagara</b></size>
+
+<b>Cerita dan Naskah</b>
+Maurensia Yusela 
+
+<b>Game Design</b>
+Amita Ratu Osswald
+
+<b>Ilustrasi Karakter, Background, dan UI</b>
+Maurensia Yusela
+
+<b>Programming</b>
+Amita Ratu Osswald
+
+<b>Made With</b>
+Unity 2022.3.62f3
+C# dan Visual Studio Code
+Adobe Photoshop
+Adobe Illustrator
+ibis Paint
+Canva
+
+<b>Sound Effects</b>
+Tap, Hint, Secret Object Found, White Petal - YouTube: TECH WALA STUDIO
+Item Obtained - YouTube: YEAH! Music | Background Music And SFX For Videos
+Footsteps - YouTube: Effecism
+Unlock - YouTube: Sound FX
+Wrong - YouTube: Sound4effects | Free Sound effects for editting
+Great - YouTube: VibeDrops
+Puzzle Snap - YouTube: Creator Assets
+Keypad - YouTube: royaltyfreesfx
+Glass Crack - YouTube: DG VFX
+
+
+<b>Music</b>
+"Lily" (Instrumental) - Alan Walker
+"Enchanted" - Keys of Moon
+"Island of Spells" Music - Dmitriy Sevostyanov
+"Lose You" Piano - Jurrivh
+"The Pain of Recalling Memories of an Empty Life" - Nobody
+"Dawn of Life" - Paul Reeves
+"Angel of My Dreams" - Jade Thirlwall
+
+<b>Special Thanks To</b>
+Tuhan Yang Maha Esa
+Seluruh dosen pembimbing dalam proyek skripsi 'One Winged Human'
+Dekan Fakultas Teknologi Informasi & Dekan Fakultas Seni Rupa dan Desain
+Ketua Program Studi Teknik Informatika & Ketua Program Studi Desain Komunikasi Visual
+Keluarga dan teman-teman yang selalu mendukung
+
+
+<b>Notes</b>
+Seluruh hak cipta musik dan efek suara tetap dimiliki oleh pemilik aslinya masing-masing.
+Game ini dibuat untuk keperluan skripsi dan bukan untuk tujuan komersial.
+Seluruh karakter dan cerita dalam game ini adalah fiksi.
+
+<b>© 2026 One Winged Human</b>
+<b>Universitas Tarumanagara</b>
+<b>Versi 1.0</b>
+
+
+<b>Terima kasih sudah bermain.</b>
